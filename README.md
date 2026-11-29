@@ -19,6 +19,10 @@ Kodi repository hosting `plugin.video.starfleet`.
 | plugin.video.starfleet |
 | script.module.starfleetscrapers |
 | script.module.starfleetresolve |
+| skin.hazmatdropzone (HazMat Drop Zone skin, Kodi 21 and 22) |
+| skin.hazmatplayset (HazMat Playset skin, Kodi 21 and 22) |
+| skin.hazmatvoxel (HazMat Voxel skin, Kodi 21 and 22) |
+| skin.hazmatcovert (HazMat Covert skin, Kodi 21 and 22) |
 | skin.hazmatretro (HazMatRetro skin, Kodi 21 and 22) |
 | skin.hazmatflix (HazMatFlix skin, Kodi 21 and 22) |
 | skin.hazmatadrenaline (HazMat Adrenaline skin, Kodi 21 and 22) |
