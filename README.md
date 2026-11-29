@@ -19,8 +19,8 @@ Kodi repository hosting `plugin.video.starfleet`.
 | plugin.video.starfleet |
 | script.module.starfleetscrapers |
 | script.module.starfleetresolve |
-| skin.hazmatdiscovery (HazMat Discovery skin, Kodi 22) |
-| skin.hazmatzion (HazMat Zion skin, Kodi 22) |
-| skin.hazmatvice (HazMat Vice skin, Kodi 22) |
-| skin.hazmatbridge (HazMat Bridge skin, Kodi 22) |
+| skin.hazmatdiscovery (HazMat Discovery skin, Kodi 21 and 22) |
+| skin.hazmatzion (HazMat Zion skin, Kodi 21 and 22) |
+| skin.hazmatvice (HazMat Vice skin, Kodi 21 and 22) |
+| skin.hazmatbridge (HazMat Bridge skin, Kodi 21 and 22) |
 | repository.starfleet |

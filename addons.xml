@@ -496,9 +496,9 @@ v1.3.103 - New: CZTeam, a private tracker, can be linked with the account passke
 v1.3.102 - Fixed: Usenet (NZB) results now show for Premiumize and TorBox users (they were cut off behind the first 100 torrent rows) and the list no longer fills with par2, rar-part and soundtrack files. Fixed: adult title searches on Usenet find names written without spaces and names with apostrophes. New: HappyFappy ratio guard and TorBox seeding for private-tracker releases. Changed: releases from private trackers (HappyFappy, BitPorn, Podzemlje) play through TorBox Pro only, so the share ratio is kept; the other debrid services never touch them. v1.3.93 - Fixed: DaddyLive channels play again (12 of 12 tried, in about 4 seconds instead of failing) and a game with many DaddyLive channels no longer waits 40 seconds for the slow ones. New: fourteen more JAV sites (MissAV, Javtiful, JAVGG, HoHoJ, JavTrailers, Caribbeancom, masutabe, iQoo, nukistream, YourAVHost, LoveH, JAV HD Porn, JAVDock, JAVXXX), listed in the JAV menu as English / Translated to English / Previews, with English titles and descriptions, thumbnails and the product code; a title that has no player on one site is looked up on the others by its code. Fixed: javbangers lists only its public videos (the private ones had no player). New: torrents can go through Put.io and LinkSnappy (when linked in Premium Services). Removed from Adult: Porn00 and LatestLeaks (dead), PelisXPorno (site down). v1.3.92 - Faster: the quick half of the free embed sources now answers in about 2 seconds instead of up to 10 (the slowest site moved to the slow half). v1.3.91 - New: soccer replays from fullmatchshows.com (full matches and halves, English and other languages) added to the soccer replay list. v1.3.90 - Fixed: the adult sites watchpornx.com, streamporn.li and adultdvdparadise.org (new page layout) list films and play again. v1.3.89 - New: NFL replays from nfl-replays.com (full game replays with ok.ru and Byse players, merged into the NFL replay list by game). v1.3.88 - Fixed: sports lists in the morning. A sport page (NBA, NHL, MLB and the other team sports) showed nothing until late in the day because the score feed still listed last night's finished games; today's and tomorrow's games are asked for now. Fixed: free sources for TV episodes (the free hosts were searched for "Show S01E01" and matched nothing, so shows like Breaking Bad had none). v1.3.87 - Fixed: event pages for games listed under a whole sport (Hockey, Basketball, Football, Baseball) and for leagues the scoreboard does not carry (AHL, OHL, NOJHL, PWHL and more) now show the two teams, records and top players where known; a live game whose list title carries the score opens its page too. v1.3.86</news>
   </extension>
 </addon>
-  <addon id="skin.hazmatzion" version="1.0.1" name="HazMat Zion" provider-name="HazMat77">
+  <addon id="skin.hazmatzion" version="1.0.2" name="HazMat Zion" provider-name="HazMat77">
 	<requires>
-		<import addon="xbmc.gui" version="5.18.0"/>
+		<import addon="xbmc.gui" version="5.17.0"/>
 	</requires>
 	<extension point="xbmc.gui.skin" debugging="false">
 		<res width="1920" height="1440" aspect="4:3" default="false" folder="xml" />
@@ -511,7 +511,7 @@ v1.3.102 - Fixed: Usenet (NZB) results now show for Premiumize and TorBox users 
 		<res width="2160" height="1080" aspect="18:9" default="false" folder="xml" />
 	</extension>
 	<extension point="xbmc.addon.metadata">
-		<summary lang="en_GB">A bright, rounded skin for Kodi 22 in the Enterprise style</summary>
+		<summary lang="en_GB">A bright, rounded skin for Kodi 21 and 22 in the Enterprise style</summary>
 		<description lang="en_GB">HazMat Zion: a light skin with a rounded menu rail, a large banner that follows the highlighted title and rows of posters.[CR]Its screens other than Home are built on Estuary, the skin that ships with Kodi (by phil65 and Ichabod Fletchman), restyled for Zion.</description>
 		<platform>all</platform>
 		<license>CC BY-SA 4.0, GNU GENERAL PUBLIC LICENSE Version 2.0</license>
@@ -521,9 +521,9 @@ v1.3.102 - Fixed: Usenet (NZB) results now show for Premiumize and TorBox users 
 		</assets>
 	</extension>
 </addon>
-  <addon id="skin.hazmatdiscovery" version="1.0.0" name="HazMat Discovery" provider-name="HazMat77">
+  <addon id="skin.hazmatdiscovery" version="1.0.1" name="HazMat Discovery" provider-name="HazMat77">
 	<requires>
-		<import addon="xbmc.gui" version="5.18.0"/>
+		<import addon="xbmc.gui" version="5.17.0"/>
 	</requires>
 	<extension point="xbmc.gui.skin" debugging="false">
 		<res width="1920" height="1440" aspect="4:3" default="false" folder="xml" />
@@ -536,7 +536,7 @@ v1.3.102 - Fixed: Usenet (NZB) results now show for Premiumize and TorBox users 
 		<res width="2160" height="1080" aspect="18:9" default="false" folder="xml" />
 	</extension>
 	<extension point="xbmc.addon.metadata">
-		<summary lang="en_GB">A dark navy skin for Kodi 22 in the Discovery style</summary>
+		<summary lang="en_GB">A dark navy skin for Kodi 21 and 22 in the Discovery style</summary>
 		<description lang="en_GB">HazMat Discovery: a deep navy skin with a labelled side menu, a search bar, a wide rounded banner that follows the highlighted title, row chips and rounded posters.[CR]Its screens other than Home are built on Estuary, the skin that ships with Kodi (by phil65 and Ichabod Fletchman), restyled for Discovery.</description>
 		<platform>all</platform>
 		<license>CC BY-SA 4.0, GNU GENERAL PUBLIC LICENSE Version 2.0</license>
@@ -546,9 +546,9 @@ v1.3.102 - Fixed: Usenet (NZB) results now show for Premiumize and TorBox users 
 		</assets>
 	</extension>
 </addon>
-  <addon id="skin.hazmatvice" version="1.0.0" name="HazMat Vice" provider-name="HazMat77">
+  <addon id="skin.hazmatvice" version="1.0.1" name="HazMat Vice" provider-name="HazMat77">
 	<requires>
-		<import addon="xbmc.gui" version="5.18.0"/>
+		<import addon="xbmc.gui" version="5.17.0"/>
 	</requires>
 	<extension point="xbmc.gui.skin" debugging="false">
 		<res width="1920" height="1440" aspect="4:3" default="false" folder="xml" />
@@ -561,7 +561,7 @@ v1.3.102 - Fixed: Usenet (NZB) results now show for Premiumize and TorBox users 
 		<res width="2160" height="1080" aspect="18:9" default="false" folder="xml" />
 	</extension>
 	<extension point="xbmc.addon.metadata">
-		<summary lang="en_GB">Neon sunsets, palm trees and a quick wheel: a Kodi 22 skin with a Vice-coast mood</summary>
+		<summary lang="en_GB">Neon sunsets, palm trees and a quick wheel: a Kodi 21 and 22 skin with a Vice-coast mood</summary>
 		<description lang="en_GB">HazMat Vice: a full-screen coastline that changes with the time of day (or the artwork of the highlighted title), a pause-menu style row of tabs, a heads-up clock, five-star ratings, slanted buttons and a round quick wheel for your shortcuts. All artwork is original.[CR]Its screens other than Home and the add-on hub are built on Estuary, the skin that ships with Kodi (by phil65 and Ichabod Fletchman), restyled. Fonts: Anton (SIL Open Font License) and Yellowtail (Apache License 2.0).</description>
 		<platform>all</platform>
 		<license>CC BY-SA 4.0, GNU GENERAL PUBLIC LICENSE Version 2.0</license>
@@ -571,9 +571,9 @@ v1.3.102 - Fixed: Usenet (NZB) results now show for Premiumize and TorBox users 
 		</assets>
 	</extension>
 </addon>
-  <addon id="skin.hazmatbridge" version="1.0.0" name="HazMat Bridge" provider-name="HazMat77">
+  <addon id="skin.hazmatbridge" version="1.0.1" name="HazMat Bridge" provider-name="HazMat77">
 	<requires>
-		<import addon="xbmc.gui" version="5.18.0"/>
+		<import addon="xbmc.gui" version="5.17.0"/>
 	</requires>
 	<extension point="xbmc.gui.skin" debugging="false">
 		<res width="1920" height="1440" aspect="4:3" default="false" folder="xml" />
@@ -586,7 +586,7 @@ v1.3.102 - Fixed: Usenet (NZB) results now show for Premiumize and TorBox users 
 		<res width="2160" height="1080" aspect="18:9" default="false" folder="xml" />
 	</extension>
 	<extension point="xbmc.addon.metadata">
-		<summary lang="en_GB">Take the captain's chair: a Kodi 22 starship bridge skin with a view screen and a crew of its own</summary>
+		<summary lang="en_GB">Take the captain's chair: a Kodi 21 and 22 starship bridge skin with a view screen and a crew of its own</summary>
 		<description lang="en_GB">HazMat Bridge puts you in the captain's chair. The view screen shows deep space, a nebula or a planet, and the artwork of whatever you highlight. Your own crew of five officers and LUMA, the ship's computer, introduce themselves, speak for each part of the menu and keep your shortcuts at their stations in the Ready Room. Names and pictures of the crew can be changed on your device. All artwork and characters are original.[CR]Its screens other than Home and the add-on hub are built on Estuary, the skin that ships with Kodi (by phil65 and Ichabod Fletchman), restyled.</description>
 		<platform>all</platform>
 		<license>CC BY-SA 4.0, GNU GENERAL PUBLIC LICENSE Version 2.0</license>
