@@ -632,7 +632,7 @@ v1.3.102 - Fixed: Usenet (NZB) results now show for Premiumize and TorBox users 
         </assets>
     </extension>
 </addon>
-  <addon id="skin.hazmatadrenaline" name="HazMat Adrenaline" version="1.0.0" provider-name="HazMat77">
+  <addon id="skin.hazmatadrenaline" name="HazMat Adrenaline" version="1.0.1" provider-name="HazMat77">
   <requires>
     <import addon="xbmc.gui" version="5.17.0"/>
   </requires>
@@ -644,7 +644,8 @@ v1.3.102 - Fixed: Usenet (NZB) results now show for Premiumize and TorBox users 
     <summary lang="en_GB">A dark control-centre skin with red highlights, for Kodi 21 and 22</summary>
     <description lang="en_GB">HazMat Adrenaline is a new skin laid out like a graphics-card control centre: tabs across the top, a home screen made of cards, tile libraries, and settings with red switches. All of its screens and pictures were made for it. It is not made by or connected to any hardware company.</description>
     <license>CC-BY-SA-4.0</license>
-    <news>1.0.0: First release, for Kodi 21 and 22.</news>
+    <news>1.0.1: The remote can now reach Search, Favorites, notifications, Settings and Exit on the top bar, and Down leaves the top tabs on every screen.
+1.0.0: First release, for Kodi 21 and 22.</news>
     <assets>
       <icon>resources/icon.png</icon>
       <fanart>resources/fanart.jpg</fanart>
