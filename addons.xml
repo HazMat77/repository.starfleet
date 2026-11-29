@@ -653,4 +653,23 @@ v1.3.102 - Fixed: Usenet (NZB) results now show for Premiumize and TorBox users 
     </assets>
   </extension>
 </addon>
+  <addon id="skin.hazmatflix" name="HazMatFlix" version="1.0.0" provider-name="HazMat77">
+    <requires>
+        <import addon="xbmc.gui" version="5.17.0"/>
+    </requires>
+    <extension point="xbmc.gui.skin" debugging="false" effectslowdown="1.0">
+        <res width="1920" height="1080" aspect="16:9" default="true" folder="xml"/>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="en_GB">A dark, picture-first skin: a large backdrop over rows of wide tiles.</summary>
+        <description lang="en_GB">HazMatFlix shows the highlighted title as a full backdrop with its details, above rows you scroll sideways: continue watching, a numbered Top 10, new films and episodes, your own folder rows and your video add-ons. Library, player, live TV and settings screens are drawn to match. Made for Kodi 21 and 22. It is an independent skin and is not connected with any streaming company.</description>
+        <platform>all</platform>
+        <license>CC-BY-SA-4.0</license>
+        <news>1.0.0 - First release.</news>
+        <assets>
+            <icon>resources/icon.png</icon>
+            <fanart>resources/fanart.jpg</fanart>
+        </assets>
+    </extension>
+</addon>
 </addons>
