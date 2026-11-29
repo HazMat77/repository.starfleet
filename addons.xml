@@ -611,4 +611,23 @@ v1.3.102 - Fixed: Usenet (NZB) results now show for Premiumize and TorBox users 
     <assets><icon>icon.png</icon></assets>
   </extension>
 </addon>
+  <addon id="skin.hazmatblackglass" version="1.0.0" name="HazMat BlackGlass" provider-name="HazMat77">
+    <requires>
+        <import addon="xbmc.gui" version="5.17.0"/>
+    </requires>
+    <extension point="xbmc.gui.skin" debugging="false">
+        <res width="1920" height="1080" aspect="16:9" default="true" folder="1080i"/>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="en_GB">Black Glass for Kodi 21 and 22</summary>
+        <description lang="en_GB">HazMat BlackGlass brings the black glass look back to new Kodi versions.[CR]It is a changed version of Black Glass Nova by Tgx (https://github.com/Tgxcorporation/skin.blackglassnova), shared under the same licence, CC BY-SA 3.0. Changes: made to run on Kodi 21 and 22, the home menu is built into the skin, and no other add-ons are needed.</description>
+        <platform>all</platform>
+        <license>CC BY-SA 3.0</license>
+        <source>https://github.com/HazMat77/repository.starfleet</source>
+        <assets>
+            <icon>icon.png</icon>
+            <fanart>fanart.jpg</fanart>
+        </assets>
+    </extension>
+</addon>
 </addons>
