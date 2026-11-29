@@ -447,12 +447,12 @@ v1.4.25 - New: when Use debrid is switched off in Starfleet, paired debrid accou
   </addon>
   <addon id="script.module.starfleetscrapers"
        name="Starfleet Scrapers"
-       version="1.3.127"
+       version="1.3.128"
        provider-name="HazMat">
   <requires>
     <import addon="xbmc.python" version="3.0.0"/>
     <import addon="script.module.requests" version="2.22.0"/>
-    <import addon="script.module.starfleetnative" version="1.0.0"/>
+    <import addon="script.module.starfleetnative" version="1.0.1"/>
     <import addon="script.module.starfleetresolve" version="1.4.10" optional="true"/>
   </requires>
   <extension point="xbmc.python.pluginsource" library="lib/default.py">
@@ -467,7 +467,8 @@ v1.4.25 - New: when Use debrid is switched off in Starfleet, paired debrid accou
     <assets><icon>icon.png</icon></assets>
     <assets><fanart>fanart.jpg</fanart></assets>
     <license>GPL-3.0-or-later</license>
-    <news>v1.3.127 - New: the Cache Money source now lists movies, TV shows and anime as well as adult releases. It needs no account and is on by default. For a TV episode only that episode and the packs that can hold it are listed, and anime released under its Japanese name is found too.
+    <news>v1.3.128 - Faster: the LimeTorrents, Youplex, KONTRAST, 1337x and Zooqle searches use the Starfleet Native module, with the same search in Python as the way back. Fixed: Youplex results are listed most seeded first. New: a DVDeez source for whole disc images (off by default).
+v1.3.127 - New: the Cache Money source now lists movies, TV shows and anime as well as adult releases. It needs no account and is on by default. For a TV episode only that episode and the packs that can hold it are listed, and anime released under its Japanese name is found too.
 v1.3.126 - Faster: several torrent site searches, live game data, the TV guide reader and the free channel guide use the new Starfleet Native module (Windows and Android; other systems work as before). Improved: matching your IPTV channels to games. New: Cache Money source (your own account). Fixed: TCloud and Vidmoly links whose video pieces are missing are no longer listed; a sports channel feed that could not be decrypted on some devices.
 v1.3.125 - New: site checks. A few sites (EXT.to, Bt4g, 1337x, SportSurge) only show their lists to a visitor who passes an "I am not a robot" check; the apps now let you pass it yourself with the arrow keys and OK, and add the site's sources once it accepts it (each can be switched off). New: the TV guide gets more channels - US and Canadian channels the free guide packs miss (CBC, CTV and Radio-Canada stations, Paramount Network, Sundance TV and others) are filled in from a second public listing, and channel names that end in a country (Diema Bulgaria, Arena Sport 2 Serbia) now match their guide. Only the countries chosen for the TV guide are downloaded.
 v1.3.124 - Fixed: the scenes of a MyPornClub title show their scene number first, so they can be told apart in the list.
@@ -600,7 +601,7 @@ v1.3.102 - Fixed: Usenet (NZB) results now show for Premiumize and TorBox users 
 </addon>
   <addon id="script.module.starfleetnative"
        name="Starfleet Native"
-       version="1.0.0"
+       version="1.0.1"
        provider-name="HazMat">
   <requires>
     <import addon="xbmc.python" version="3.0.0"/>
