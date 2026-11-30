@@ -28,7 +28,7 @@
   </addon>
   <addon id="plugin.video.starfleet"
        name="Starfleet"
-       version="2.3.715"
+       version="2.3.716"
        provider-name="HazMat">
 
   <requires>
@@ -39,7 +39,7 @@
     <import addon="script.module.inputstreamhelper" version="0.5.9" optional="true"/>
     <import addon="pvr.iptvsimple" version="21.11.0" optional="true"/>
     <import addon="script.module.starfleetresolve" version="1.4.45"/>
-    <import addon="script.module.starfleetscrapers" version="1.3.127"/>
+    <import addon="script.module.starfleetscrapers" version="1.3.129"/>
     <import addon="script.module.resolveurl" version="5.1.206"/>
   </requires>
 
@@ -61,7 +61,8 @@
     <forum/>
     <website/>
     <source/>
-    <news>v2.3.715 - New: shortcuts for builds. Every Starfleet section now opens as an ordinary folder, so it can be added to a menu, widget or button in any skin without changing skins. Settings > General > Shortcuts for builders adds all sections to Kodi Favourites (then Favourites in any skin has them), saves the list of shortcut links to a folder, or shows a single link. Fixed: opening a details screen from inside another one no longer ends with an error. Fixed: a highlighted title's trailer now stops when a menu opens or you leave Home, even if the player was still loading it.
+    <news>v2.3.716 - Faster: the Free TV channel list and guide, and the Adult Full Library, are built with less work for your device.
+v2.3.715 - New: shortcuts for builds. Every Starfleet section now opens as an ordinary folder, so it can be added to a menu, widget or button in any skin without changing skins. Settings > General > Shortcuts for builders adds all sections to Kodi Favourites (then Favourites in any skin has them), saves the list of shortcut links to a folder, or shows a single link. Fixed: opening a details screen from inside another one no longer ends with an error. Fixed: a highlighted title's trailer now stops when a menu opens or you leave Home, even if the player was still loading it.
 v2.3.714 - New: a Cache Money switch with the debrid sources in Settings. Cache Money now lists sources for movies, TV shows and anime as well as adult releases. It needs no account, and it is on to start with.
 v2.3.713 - Faster: the TV Guide builds its channel list and guide much sooner and with far less memory. Faster: a long season opens without the wait (watched marks are read once, not once per episode). Fixed: movie and episode links whose playlist address does not end in .m3u8, or whose video pieces are disguised as pictures, now go through the relay; a link that turns out to be a web page is reported instead of played. Fixed: an actor's list no longer includes titles flagged as adult. Fixed: installing IPTV Simple Client from TV Guide. Fixed: the adult PIN. Fixed: secure connections to some sites failed on a few devices (certificates). New: sort the source list.
 v2.3.712 - Fixed: Grid layout - Up now reaches the top menu (it jumped to the bottom of the grid) and the selected poster has an orange frame. Fixed: Discovery layout - added the search bar across the top (Movies, TV Shows or Anime), category names sit centred in their buttons and an empty fifth button no longer shows. Fixed: Rows and Holiday layouts - Play is grey until it is selected, the poster frame shows all four sides and only on the selected row, and Settings is no longer cut off in the top menu. v2.3.711 - New: Settings > IPTV > TV guide countries - tick the countries whose channels get TV guide data (United States and Canada are on to start with; every extra country makes the guide slower to build). New: Starfleet Helper 1.1.0 can pass the "I am not a robot" check of a few sites (EXT.to, Bt4g, 1337x, SportSurge) - the check opens full screen, you move the arrow with the arrow keys and press OK, and the site's sources are added to the searches (switch them off any time). Needs Starfleet Scrapers 1.3.125. v2.3.710 - Fixed: the Discovery and Enterprise Home screens could not be moved down the section list (Down did nothing), the section highlight was invisible on Discovery, and Left / Up from the posters always landed on Movies and switched the rows to Movies. Left or Up now returns to the section you came from on every Home layout, and the poster frame no longer stays lit while you are in the section list. Fixed: Settings had 21 sections, one over what Kodi's remote navigation handles reliably; the USA and Canadian channel settings now sit with Live TV. v2.3.709 - New: every Home layout (Shuttle, Voyager, Flyer, Discovery, Holiday and Enterprise) now has its own screen that follows the layouts of HazMat TV: top bar or side menu, hero banner, Play and More Info, cards and captions. Fixed white boxes in the menus and a Play button without a label.
@@ -448,12 +449,12 @@ v1.4.25 - New: when Use debrid is switched off in Starfleet, paired debrid accou
   </addon>
   <addon id="script.module.starfleetscrapers"
        name="Starfleet Scrapers"
-       version="1.3.128"
+       version="1.3.129"
        provider-name="HazMat">
   <requires>
     <import addon="xbmc.python" version="3.0.0"/>
     <import addon="script.module.requests" version="2.22.0"/>
-    <import addon="script.module.starfleetnative" version="1.0.1"/>
+    <import addon="script.module.starfleetnative" version="1.0.2"/>
     <import addon="script.module.starfleetresolve" version="1.4.10" optional="true"/>
   </requires>
   <extension point="xbmc.python.pluginsource" library="lib/default.py">
@@ -468,7 +469,8 @@ v1.4.25 - New: when Use debrid is switched off in Starfleet, paired debrid accou
     <assets><icon>icon.png</icon></assets>
     <assets><fanart>fanart.jpg</fanart></assets>
     <license>GPL-3.0-or-later</license>
-    <news>v1.3.128 - Faster: the LimeTorrents, Youplex, KONTRAST, 1337x and Zooqle searches use the Starfleet Native module, with the same search in Python as the way back. Fixed: Youplex results are listed most seeded first. New: a DVDeez source for whole disc images (off by default).
+    <news>v1.3.129 - Faster: the Free TV guide and the Adult Full Library hand much of their downloading and sorting to Starfleet Native, with less processor work. If that is not possible, the same work is done as before. Better: with the audio language filter on, releases with Russian audio are now left out even when their names do not say so.
+v1.3.128 - Faster: the LimeTorrents, Youplex, KONTRAST, 1337x and Zooqle searches use the Starfleet Native module, with the same search in Python as the way back. Fixed: Youplex results are listed most seeded first. New: a DVDeez source for whole disc images (off by default).
 v1.3.127 - New: the Cache Money source now lists movies, TV shows and anime as well as adult releases. It needs no account and is on by default. For a TV episode only that episode and the packs that can hold it are listed, and anime released under its Japanese name is found too.
 v1.3.126 - Faster: several torrent site searches, live game data, the TV guide reader and the free channel guide use the new Starfleet Native module (Windows and Android; other systems work as before). Improved: matching your IPTV channels to games. New: Cache Money source (your own account). Fixed: TCloud and Vidmoly links whose video pieces are missing are no longer listed; a sports channel feed that could not be decrypted on some devices.
 v1.3.125 - New: site checks. A few sites (EXT.to, Bt4g, 1337x, SportSurge) only show their lists to a visitor who passes an "I am not a robot" check; the apps now let you pass it yourself with the arrow keys and OK, and add the site's sources once it accepts it (each can be switched off). New: the TV guide gets more channels - US and Canadian channels the free guide packs miss (CBC, CTV and Radio-Canada stations, Paramount Network, Sundance TV and others) are filled in from a second public listing, and channel names that end in a country (Diema Bulgaria, Arena Sport 2 Serbia) now match their guide. Only the countries chosen for the TV guide are downloaded.
@@ -602,7 +604,7 @@ v1.3.102 - Fixed: Usenet (NZB) results now show for Premiumize and TorBox users 
 </addon>
   <addon id="script.module.starfleetnative"
        name="Starfleet Native"
-       version="1.0.1"
+       version="1.0.2"
        provider-name="HazMat">
   <requires>
     <import addon="xbmc.python" version="3.0.0"/>
@@ -610,7 +612,7 @@ v1.3.102 - Fixed: Usenet (NZB) results now show for Premiumize and TorBox users 
   <extension point="xbmc.python.module" library="lib"/>
   <extension point="xbmc.addon.metadata">
     <summary lang="en_GB">Faster parts of Starfleet</summary>
-    <description lang="en_GB">Native code that Starfleet uses on Windows (64-bit) and Android for some of its source searches, live scores, the TV guide and stream decoding. On other systems, or if it cannot be loaded, Starfleet does the same work itself.</description>
+    <description lang="en_GB">Native code that Starfleet uses on Windows (64-bit) and Android for some of its source searches, live scores, the TV guide, long list pages and stream decoding. On other systems, or if it cannot be loaded, Starfleet does the same work itself.</description>
     <platform>all</platform>
     <assets><icon>icon.png</icon></assets>
   </extension>
