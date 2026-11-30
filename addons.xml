@@ -28,7 +28,7 @@
   </addon>
   <addon id="plugin.video.starfleet"
        name="Starfleet"
-       version="2.3.716"
+       version="2.3.717"
        provider-name="HazMat">
 
   <requires>
@@ -39,7 +39,7 @@
     <import addon="script.module.inputstreamhelper" version="0.5.9" optional="true"/>
     <import addon="pvr.iptvsimple" version="21.11.0" optional="true"/>
     <import addon="script.module.starfleetresolve" version="1.4.45"/>
-    <import addon="script.module.starfleetscrapers" version="1.3.129"/>
+    <import addon="script.module.starfleetscrapers" version="1.3.130"/>
     <import addon="script.module.resolveurl" version="5.1.206"/>
   </requires>
 
@@ -61,7 +61,8 @@
     <forum/>
     <website/>
     <source/>
-    <news>v2.3.716 - Faster: the Free TV channel list and guide, and the Adult Full Library, are built with less work for your device.
+    <news>v2.3.717 - The Free TV channel list is built a little faster.
+v2.3.716 - Faster: the Free TV channel list and guide, and the Adult Full Library, are built with less work for your device.
 v2.3.715 - New: shortcuts for builds. Every Starfleet section now opens as an ordinary folder, so it can be added to a menu, widget or button in any skin without changing skins. Settings > General > Shortcuts for builders adds all sections to Kodi Favourites (then Favourites in any skin has them), saves the list of shortcut links to a folder, or shows a single link. Fixed: opening a details screen from inside another one no longer ends with an error. Fixed: a highlighted title's trailer now stops when a menu opens or you leave Home, even if the player was still loading it.
 v2.3.714 - New: a Cache Money switch with the debrid sources in Settings. Cache Money now lists sources for movies, TV shows and anime as well as adult releases. It needs no account, and it is on to start with.
 v2.3.713 - Faster: the TV Guide builds its channel list and guide much sooner and with far less memory. Faster: a long season opens without the wait (watched marks are read once, not once per episode). Fixed: movie and episode links whose playlist address does not end in .m3u8, or whose video pieces are disguised as pictures, now go through the relay; a link that turns out to be a web page is reported instead of played. Fixed: an actor's list no longer includes titles flagged as adult. Fixed: installing IPTV Simple Client from TV Guide. Fixed: the adult PIN. Fixed: secure connections to some sites failed on a few devices (certificates). New: sort the source list.
@@ -449,12 +450,12 @@ v1.4.25 - New: when Use debrid is switched off in Starfleet, paired debrid accou
   </addon>
   <addon id="script.module.starfleetscrapers"
        name="Starfleet Scrapers"
-       version="1.3.129"
+       version="1.3.130"
        provider-name="HazMat">
   <requires>
     <import addon="xbmc.python" version="3.0.0"/>
     <import addon="script.module.requests" version="2.22.0"/>
-    <import addon="script.module.starfleetnative" version="1.0.2"/>
+    <import addon="script.module.starfleetnative" version="1.0.3"/>
     <import addon="script.module.starfleetresolve" version="1.4.10" optional="true"/>
   </requires>
   <extension point="xbmc.python.pluginsource" library="lib/default.py">
@@ -469,7 +470,7 @@ v1.4.25 - New: when Use debrid is switched off in Starfleet, paired debrid accou
     <assets><icon>icon.png</icon></assets>
     <assets><fanart>fanart.jpg</fanart></assets>
     <license>GPL-3.0-or-later</license>
-    <news>v1.3.129 - Faster: the Free TV guide and the Adult Full Library hand much of their downloading and sorting to Starfleet Native, with less processor work. If that is not possible, the same work is done as before. Better: with the audio language filter on, releases with Russian audio are now left out even when their names do not say so.
+    <news>v1.3.130 - Faster: video that arrives disguised as pictures on some sports streams is now decoded by Starfleet Native, with much less processor work. If that is not possible, it is decoded as before. The Free TV guide remembers how it matched channel names. The Adult Full Library no longer downloads around 190 pages from one site that currently return nothing. v1.3.129 - Faster: the Free TV guide and the Adult Full Library hand much of their downloading and sorting to Starfleet Native, with less processor work. If that is not possible, the same work is done as before. Better: with the audio language filter on, releases with Russian audio are now left out even when their names do not say so.
 v1.3.128 - Faster: the LimeTorrents, Youplex, KONTRAST, 1337x and Zooqle searches use the Starfleet Native module, with the same search in Python as the way back. Fixed: Youplex results are listed most seeded first. New: a DVDeez source for whole disc images (off by default).
 v1.3.127 - New: the Cache Money source now lists movies, TV shows and anime as well as adult releases. It needs no account and is on by default. For a TV episode only that episode and the packs that can hold it are listed, and anime released under its Japanese name is found too.
 v1.3.126 - Faster: several torrent site searches, live game data, the TV guide reader and the free channel guide use the new Starfleet Native module (Windows and Android; other systems work as before). Improved: matching your IPTV channels to games. New: Cache Money source (your own account). Fixed: TCloud and Vidmoly links whose video pieces are missing are no longer listed; a sports channel feed that could not be decrypted on some devices.
@@ -604,7 +605,7 @@ v1.3.102 - Fixed: Usenet (NZB) results now show for Premiumize and TorBox users 
 </addon>
   <addon id="script.module.starfleetnative"
        name="Starfleet Native"
-       version="1.0.2"
+       version="1.0.3"
        provider-name="HazMat">
   <requires>
     <import addon="xbmc.python" version="3.0.0"/>
