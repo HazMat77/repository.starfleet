@@ -19,6 +19,7 @@ Kodi repository hosting `plugin.video.starfleet`.
 | plugin.video.starfleet |
 | script.module.starfleetscrapers |
 | script.module.starfleetresolve |
+| plugin.program.hazmatwizard (HazMat Wizard: skins and the Starfleet plugin from one screen) |
 | skin.hazmatdropzone (HazMat Drop Zone skin, Kodi 21 and 22) |
 | skin.hazmatplayset (HazMat Playset skin, Kodi 21 and 22) |
 | skin.hazmatvoxel (HazMat Voxel skin, Kodi 21 and 22) |
