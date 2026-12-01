@@ -797,4 +797,27 @@ v1.3.102 - Fixed: Usenet (NZB) results now show for Premiumize and TorBox users 
         </assets>
     </extension>
 </addon>
+  <addon id="script.skin.starfleetbuilder" name="Starfleet Skin Builder" version="1.0.0" provider-name="HazMat">
+    <requires>
+        <import addon="xbmc.python" version="3.0.0"/>
+        <import addon="xbmc.addon" version="20.0.0"/>
+    </requires>
+    <extension point="xbmc.python.script" library="default.py">
+        <provides>executable</provides>
+    </extension>
+    <extension point="xbmc.python.pluginsource" library="plugin.py">
+        <provides>video</provides>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="en_GB">Starfleet Skin Builder: home menu sections and widgets for the skin you use, plus combined lists with no duplicates</summary>
+        <description lang="en_GB">Create home menu sections and widgets and put them into the skin you are using in one step. Combined lists join several lists, drop the duplicate movies and shows, fill in missing artwork and summaries from TMDB, and when you open an item a dialog lists every source that has it so you can choose.</description>
+        <platform>all</platform>
+        <license>GPL-2.0-or-later</license>
+        <assets>
+            <icon>icon.png</icon>
+            <fanart>fanart.jpg</fanart>
+        </assets>
+        <news>v1.0.0 - First Starfleet release: build home menu sections and widgets into the current skin, combined lists without duplicates with a source picker, artwork and summaries filled in from TMDB. For Kodi 21 and 22.</news>
+    </extension>
+</addon>
 </addons>
