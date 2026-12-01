@@ -801,7 +801,7 @@ v1.3.102 - Fixed: Usenet (NZB) results now show for Premiumize and TorBox users 
         </assets>
     </extension>
 </addon>
-  <addon id="script.skin.starfleetbuilder" name="Starfleet Skin Builder" version="1.0.0" provider-name="HazMat">
+  <addon id="script.skin.starfleetbuilder" name="Starfleet Skin Builder" version="1.1.0" provider-name="HazMat">
     <requires>
         <import addon="xbmc.python" version="3.0.0"/>
         <import addon="xbmc.addon" version="20.0.0"/>
@@ -821,7 +821,8 @@ v1.3.102 - Fixed: Usenet (NZB) results now show for Premiumize and TorBox users 
             <icon>icon.png</icon>
             <fanart>fanart.jpg</fanart>
         </assets>
-        <news>v1.0.0 - First Starfleet release: build home menu sections and widgets into the current skin, combined lists without duplicates with a source picker, artwork and summaries filled in from TMDB. For Kodi 21 and 22.</news>
+        <news>v1.1.0 - Run now opens the builder: choose an installed skin (any skin), choose the main menu item to rename or add after, add installed add-ons whole or by section, library lists or combined lists, then Generate rewrites the skin and reloads it. Restore puts the skin back. Favourites fallback for protected skins.
+v1.0.0 - First Starfleet release: build home menu sections and widgets into the current skin, combined lists without duplicates with a source picker, artwork and summaries filled in from TMDB. For Kodi 21 and 22.</news>
     </extension>
 </addon>
 </addons>
