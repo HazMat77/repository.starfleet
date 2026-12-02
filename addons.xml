@@ -801,7 +801,7 @@ v1.3.102 - Fixed: Usenet (NZB) results now show for Premiumize and TorBox users 
         </assets>
     </extension>
 </addon>
-  <addon id="script.skin.starfleetbuilder" name="Starfleet Skin Builder" version="1.2.0" provider-name="HazMat">
+  <addon id="script.skin.starfleetbuilder" name="Starfleet Skin Builder" version="1.2.1" provider-name="HazMat">
     <requires>
         <import addon="xbmc.python" version="3.0.0"/>
         <import addon="xbmc.addon" version="20.0.0"/>
@@ -823,7 +823,8 @@ v1.3.102 - Fixed: Usenet (NZB) results now show for Premiumize and TorBox users 
             <icon>icon.png</icon>
             <fanart>fanart.jpg</fanart>
         </assets>
-        <news>v1.2.0 - Auto-play trailers inside the skin (played through Starfleet Resolver, which is now installed with the builder) and a glass effect: every widget gets its own glass case. Both are in Settings and are written into the skin on Generate; the builder works out where each skin draws its widgets.
+        <news>v1.2.1 - Trailers have a full screen toggle: on, the trailer fills the screen behind the skin; off, it plays in a window (corner of your choice). Anything finer is a few lines in the skin's Home.xml, marked with a comment.
+v1.2.0 - Auto-play trailers inside the skin (played through Starfleet Resolver, which is now installed with the builder) and a glass effect: every widget gets its own glass case. Both are in Settings and are written into the skin on Generate; the builder works out where each skin draws its widgets.
 v1.1.0 - Run now opens the builder: choose an installed skin (any skin), choose the main menu item to rename or add after, add installed add-ons whole or by section, library lists or combined lists, then Generate rewrites the skin and reloads it. Restore puts the skin back. Favourites fallback for protected skins.
 v1.0.0 - First Starfleet release: build home menu sections and widgets into the current skin, combined lists without duplicates with a source picker, artwork and summaries filled in from TMDB. For Kodi 21 and 22.</news>
     </extension>
