@@ -403,7 +403,7 @@ v2.3.215 - Fixed three real skin-navigation bugs found by live-testing on the Fi
 </addon>
   <addon id="script.module.starfleetresolve"
        name="Starfleet Resolver"
-       version="1.4.48"
+       version="1.4.49"
        provider-name="HazMat">
   <requires>
     <import addon="xbmc.python" version="3.0.0"/>
@@ -422,7 +422,7 @@ v2.3.215 - Fixed three real skin-navigation bugs found by live-testing on the Fi
     <description lang="en">Resolves video player and host addresses to playable streams. Covers sports, live and adult hosts that other resolvers do not, and falls back to ResolveURL for every host it knows.</description>
     <platform>all</platform>
     <license>GPL-3.0-or-later</license>
-    <news>v1.4.48 - Fixed: debrid links (AllDebrid, Real-Debrid, Premiumize, TorBox and the other services) failed for a minute and a half after a single dropped connection to the service; debrid services are never skipped now and a dropped connection is tried again once. v1.4.46 - StreamFree links play again. Fixed video hosts refusing links because spaces in the browser name were sent as plus signs. Videos with several qualities (such as ok.ru replays) no longer fail while waiting for a quality to be picked. v1.4.45 - Fixed: VixSrc links failed with "403 Forbidden". Fixed: two hosts (KSPlayer, Mega3x) stopped with an error before looking for a link. Changed: a Voe video that asks for a human check now says so. Faster: some stream decryption uses the Starfleet Native module.
+    <news>v1.4.49 - Fixed: AllDebrid links that were already unlocked (debrid.it/dl?file=...) were not recognised as playable and were sent through the resolvers again, so they failed to play; unlocked files from AllDebrid, Real-Debrid, TorBox and Debrid-Link now play as they are. v1.4.48 - Fixed: debrid links (AllDebrid, Real-Debrid, Premiumize, TorBox and the other services) failed for a minute and a half after a single dropped connection to the service; debrid services are never skipped now and a dropped connection is tried again once. v1.4.46 - StreamFree links play again. Fixed video hosts refusing links because spaces in the browser name were sent as plus signs. Videos with several qualities (such as ok.ru replays) no longer fail while waiting for a quality to be picked. v1.4.45 - Fixed: VixSrc links failed with "403 Forbidden". Fixed: two hosts (KSPlayer, Mega3x) stopped with an error before looking for a link. Changed: a Voe video that asks for a human check now says so. Faster: some stream decryption uses the Starfleet Native module.
 v1.4.44 - Fixed: a failed load of the copy of the ResolveURL host resolvers is repeated at once (3 tries, 1.5 s apart), so the first link played right after the app starts is not lost.
 v1.4.43 - Fixed: when the copy of the ResolveURL host resolvers failed to load once (two lookups at the same moment on a slow device), hosts only that copy knows - LuluStream and others - stayed unresolved until the app was restarted; it is now loaded once at a time and tried again.
 v1.4.42 - Fixed: player pages that keep their playlist address in a globalurl variable (Strikeout, VIPLeague and similar) are read.
