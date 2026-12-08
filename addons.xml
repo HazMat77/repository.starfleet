@@ -801,12 +801,12 @@ v1.3.102 - Fixed: Usenet (NZB) results now show for Premiumize and TorBox users 
         </assets>
     </extension>
 </addon>
-  <addon id="script.skin.starfleetbuilder" name="Starfleet Skin Builder" version="1.3.1" provider-name="HazMat">
+  <addon id="script.skin.starfleetbuilder" name="Starfleet Skin Builder" version="1.3.2" provider-name="HazMat">
     <requires>
-        <import addon="xbmc.python" version="3.0.0" />
-        <import addon="xbmc.addon" version="20.0.0" />
-        <import addon="script.module.starfleetresolve" />
-        <import addon="script.module.starfleetscrapers" version="1.3.140" />
+        <import addon="xbmc.python" version="3.0.0"/>
+        <import addon="xbmc.addon" version="20.0.0"/>
+        <import addon="script.module.starfleetresolve"/>
+        <import addon="script.module.starfleetscrapers" version="1.3.140"/>
     </requires>
     <extension point="xbmc.python.script" library="default.py">
         <provides>executable</provides>
@@ -814,7 +814,7 @@ v1.3.102 - Fixed: Usenet (NZB) results now show for Premiumize and TorBox users 
     <extension point="xbmc.python.pluginsource" library="plugin.py">
         <provides>video</provides>
     </extension>
-    <extension point="xbmc.service" library="service.py" />
+    <extension point="xbmc.service" library="service.py"/>
     <extension point="xbmc.addon.metadata">
         <summary lang="en_GB">Starfleet Skin Builder: home menu sections and widgets for the skin you use, plus a glass effect for every widget, auto-play trailers and combined lists with no duplicates</summary>
         <description lang="en_GB">Pick any installed skin, rename its main menu items and add shortcuts (add-ons, add-on sections, library lists, combined lists), then Generate rewrites the skin and reloads it. Settings: a glass effect that puts each widget in its own glass case, and auto-play trailers inside the skin through Starfleet Resolver. Create home menu sections and widgets and put them into the skin you are using in one step. Combined lists join several lists, drop the duplicate movies and shows, fill in missing artwork and summaries from TMDB, and when you open an item a dialog lists every source that has it so you can choose.</description>
@@ -824,7 +824,8 @@ v1.3.102 - Fixed: Usenet (NZB) results now show for Premiumize and TorBox users 
             <icon>icon.png</icon>
             <fanart>fanart.jpg</fanart>
         </assets>
-        <news>v1.3.1 - Highlight a menu item that has a page (Movies, TV Shows and so on) and its rows of widgets show on the Home screen right away: TMDB categories or add-on lists, posters and details, Right key to go into them, click to play through the page's chosen sources. Works with skins that draw their menu as buttons (Covert and its relatives); other skins still open the page when the item is clicked.
+        <news>v1.3.2 - Lines of widgets on screen at once (the page's own view, and its Home-screen shelf while a menu button is highlighted) can now go up to 5, not just 3 - change it under "Lines shown at once" when customising the page.
+v1.3.1 - Highlight a menu item that has a page (Movies, TV Shows and so on) and its rows of widgets show on the Home screen right away: TMDB categories or add-on lists, posters and details, Right key to go into them, click to play through the page's chosen sources. Works with skins that draw their menu as buttons (Covert and its relatives); other skins still open the page when the item is clicked.
 v1.3.0 - Full customisation of what a menu item opens. Choose "Make it open my own page": pick the lines of widgets (several TMDB categories and genres, installed add-ons or their sections), how many lines show at once and how many titles each has, whether posters and summaries come from TMDB or the list itself, and which Starfleet scrapers (one or several) the links come from. Works under every skin.
 v1.2.2 - Fix: skins that draw their main menu as a column of buttons (Covert, Dropzone, Flix, Adrenaline and the like) can now be edited: TV Shows, Movies, Live TV and the rest can be renamed and shortcuts added after them.
 v1.2.1 - Trailers have a full screen toggle: on, the trailer fills the screen behind the skin; off, it plays in a window (corner of your choice). Anything finer is a few lines in the skin's Home.xml, marked with a comment.
