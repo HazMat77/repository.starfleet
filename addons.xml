@@ -654,19 +654,20 @@ v1.3.102 - Fixed: Usenet (NZB) results now show for Premiumize and TorBox users 
         </assets>
     </extension>
 </addon>
-  <addon id="skin.hazmatflix" name="HazMatFlix" version="1.0.1" provider-name="HazMat77">
+  <addon id="skin.hazmatflix" name="HazMatFlix" version="1.1.0" provider-name="HazMat77">
     <requires>
-        <import addon="xbmc.gui" version="5.17.0" />
+        <import addon="xbmc.gui" version="5.17.0"/>
+        <import addon="script.skinshortcuts" version="2.0.3"/>
     </requires>
     <extension point="xbmc.gui.skin" debugging="false" effectslowdown="1.0">
-        <res width="1920" height="1080" aspect="16:9" default="true" folder="xml" />
+        <res width="1920" height="1080" aspect="16:9" default="true" folder="xml"/>
     </extension>
     <extension point="xbmc.addon.metadata">
         <summary lang="en_GB">A dark, picture-first skin: a large backdrop over rows of wide tiles.</summary>
         <description lang="en_GB">HazMatFlix shows the highlighted title as a full backdrop with its details, above rows you scroll sideways: continue watching, a numbered Top 10, new films and episodes, your own folder rows and your video add-ons. Library, player, live TV and settings screens are drawn to match. Made for Kodi 21 and 22. It is an independent skin and is not connected with any streaming company.</description>
         <platform>all</platform>
         <license>CC-BY-SA-4.0</license>
-        <news>1.0.1 - The System info summary page shows again, and the Top 10 number ten is no longer cut off.</news>
+        <news>1.1.0 - New: the menu, its submenus and up to five widget rows for every entry can now be changed with Skin Shortcuts, as in other Kodi skins. Open &quot;Menu and widgets&quot; in the Home menu, or Skin settings. Works on Kodi 21 and 22.</news>
         <assets>
             <icon>resources/icon.png</icon>
             <fanart>resources/fanart.jpg</fanart>
