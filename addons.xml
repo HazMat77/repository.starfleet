@@ -581,9 +581,10 @@ v1.3.102 - Fixed: Usenet (NZB) results now show for Premiumize and TorBox users 
         </assets>
     </extension>
 </addon>
-  <addon id="skin.hazmatbridge" version="1.0.3" name="HazMat Bridge" provider-name="HazMat77">
+  <addon id="skin.hazmatbridge" version="1.1.0" name="HazMat Bridge" provider-name="HazMat77">
     <requires>
         <import addon="xbmc.gui" version="5.17.0" />
+        <import addon="script.skinshortcuts" version="2.0.3"/>
     </requires>
     <extension point="xbmc.gui.skin" debugging="false">
         <res width="1920" height="1440" aspect="4:3" default="false" folder="xml" />
@@ -600,6 +601,7 @@ v1.3.102 - Fixed: Usenet (NZB) results now show for Premiumize and TorBox users 
         <description lang="en_GB">HazMat Bridge puts you in the captain's chair. The view screen shows deep space, a nebula or a planet, and the artwork of whatever you highlight. Your own crew of five officers and LUMA, the ship's computer, introduce themselves, speak for each part of the menu and keep your shortcuts at their stations in the Ready Room. Names and pictures of the crew can be changed on your device. All artwork and characters are original.[CR]Its screens other than Home and the add-on hub are built on Estuary, the skin that ships with Kodi (by phil65 and Ichabod Fletchman), restyled.</description>
         <platform>all</platform>
         <license>CC BY-SA 4.0, GNU GENERAL PUBLIC LICENSE Version 2.0</license>
+        <news>1.1.0 - New: the menu, its submenus and up to five widget rows for every entry can now be changed with Skin Shortcuts, as in other Kodi skins. Open &quot;Menu and widgets&quot; in the Home menu, or Skin settings. Works on Kodi 21 and 22.</news>
         <assets>
             <icon>resources/icon.png</icon>
             <fanart>resources/fanart.jpg</fanart>
