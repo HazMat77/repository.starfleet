@@ -840,4 +840,24 @@ v1.0.0 - First Starfleet release: build home menu sections and widgets into the 
         </assets>
     </extension>
 </addon>
+  <addon id="skin.hazmatvoyager" name="HazMat Voyager" version="1.0.0" provider-name="HazMat77">
+    <requires>
+        <import addon="xbmc.gui" version="5.17.0"/>
+        <import addon="script.skinshortcuts" version="2.0.3"/>
+    </requires>
+    <extension point="xbmc.gui.skin" debugging="false" effectslowdown="1.0">
+        <res width="1920" height="1080" aspect="16:9" default="true" folder="xml"/>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="en_GB">Clean black and white: one long rounded menu, a big title and wide tiles with captions.</summary>
+        <description lang="en_GB">Clean black and white: one long rounded menu, a big title and wide tiles with captions. Made for Kodi 21 and 22. The menu, submenus and up to five widget rows for every entry can be changed with Skin Shortcuts. It is an independent skin with its own artwork.</description>
+        <platform>all</platform>
+        <license>CC-BY-SA-4.0</license>
+        <news>1.0.0 - First release. The menu, submenus and up to five widget rows for every entry can be changed with Skin Shortcuts.</news>
+        <assets>
+            <icon>resources/icon.png</icon>
+            <fanart>resources/fanart.jpg</fanart>
+        </assets>
+    </extension>
+</addon>
 </addons>
