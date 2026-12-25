@@ -730,19 +730,20 @@ v1.3.102 - Fixed: Usenet (NZB) results now show for Premiumize and TorBox users 
         </assets>
     </extension>
 </addon>
-  <addon id="skin.hazmatplayset" name="HazMat Playset" version="1.0.1" provider-name="HazMat77">
+  <addon id="skin.hazmatplayset" name="HazMat Playset" version="1.1.0" provider-name="HazMat77">
     <requires>
-        <import addon="xbmc.gui" version="5.17.0" />
+        <import addon="xbmc.gui" version="5.17.0"/>
+        <import addon="script.skinshortcuts" version="2.0.3"/>
     </requires>
     <extension point="xbmc.gui.skin" debugging="false" effectslowdown="1.0">
-        <res width="1920" height="1080" aspect="16:9" default="true" folder="xml" />
+        <res width="1920" height="1080" aspect="16:9" default="true" folder="xml"/>
     </extension>
     <extension point="xbmc.addon.metadata">
         <summary lang="en_GB">A rounded, bright skin: an icon rail down the left, a feature banner and rows of square tiles.</summary>
         <description lang="en_GB">HazMat Playset keeps your sections in an icon rail down the left, shows the highlighted title in a wide banner, and lists everything underneath as rows of square tiles with their ratings: continue watching, new films and episodes, your own folder rows and your video add-ons. Library, player, live TV and settings screens are drawn to match. Made for Kodi 21 and 22. It is an independent skin with its own artwork and is not connected with any game or game company.</description>
         <platform>all</platform>
         <license>CC-BY-SA-4.0</license>
-        <news>1.0.1 - Fixed: the cursor now moves down through the Home rows and the Home row options, Back no longer crashes Kodi in lists and menus, and Back from a Home row returns to the menu.</news>
+        <news>1.1.0 - New: the menu, its submenus and up to five widget rows for every entry can now be changed with Skin Shortcuts, as in other Kodi skins. Open &quot;Menu and widgets&quot; in the Home menu, or Skin settings. Works on Kodi 21 and 22.</news>
         <assets>
             <icon>resources/icon.png</icon>
             <fanart>resources/fanart.jpg</fanart>
