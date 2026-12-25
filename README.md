@@ -19,6 +19,7 @@ Kodi repository hosting `plugin.video.starfleet`.
 | plugin.video.starfleet |
 | script.module.starfleetscrapers |
 | script.module.starfleetresolve |
+| skin.hazmatrows (HazMat Rows skin, Kodi 21 and 22) |
 | skin.hazmatshuttle (HazMat Shuttle skin, Kodi 21 and 22) |
 | skin.hazmatflyer (HazMat Flyer skin, Kodi 21 and 22) |
 | skin.hazmatvoyager (HazMat Voyager skin, Kodi 21 and 22) |
