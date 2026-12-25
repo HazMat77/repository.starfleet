@@ -554,9 +554,10 @@ v1.3.102 - Fixed: Usenet (NZB) results now show for Premiumize and TorBox users 
         </assets>
     </extension>
 </addon>
-  <addon id="skin.hazmatvice" version="1.0.3" name="HazMat Vice" provider-name="HazMat77">
+  <addon id="skin.hazmatvice" version="1.1.0" name="HazMat Vice" provider-name="HazMat77">
     <requires>
         <import addon="xbmc.gui" version="5.17.0" />
+        <import addon="script.skinshortcuts" version="2.0.3"/>
     </requires>
     <extension point="xbmc.gui.skin" debugging="false">
         <res width="1920" height="1440" aspect="4:3" default="false" folder="xml" />
@@ -573,6 +574,7 @@ v1.3.102 - Fixed: Usenet (NZB) results now show for Premiumize and TorBox users 
         <description lang="en_GB">HazMat Vice: a full-screen coastline that changes with the time of day (or the artwork of the highlighted title), a pause-menu style row of tabs, a heads-up clock, five-star ratings, slanted buttons and a round quick wheel for your shortcuts. All artwork is original.[CR]Its screens other than Home and the add-on hub are built on Estuary, the skin that ships with Kodi (by phil65 and Ichabod Fletchman), restyled. Fonts: Anton (SIL Open Font License) and Yellowtail (Apache License 2.0).</description>
         <platform>all</platform>
         <license>CC BY-SA 4.0, GNU GENERAL PUBLIC LICENSE Version 2.0</license>
+        <news>1.1.0 - New: the menu, its submenus and up to five widget rows for every entry can now be changed with Skin Shortcuts, as in other Kodi skins. Open &quot;Menu and widgets&quot; in the Home menu, or Skin settings. Works on Kodi 21 and 22.</news>
         <assets>
             <icon>resources/icon.png</icon>
             <fanart>resources/fanart.jpg</fanart>
