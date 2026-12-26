@@ -28,7 +28,7 @@
   </addon>
   <addon id="plugin.video.starfleet"
        name="Starfleet"
-       version="2.3.746"
+       version="2.3.747"
        provider-name="HazMat">
 
   <requires>
@@ -40,7 +40,7 @@
     <import addon="pvr.iptvsimple" version="21.11.0" optional="true"/>
     <import addon="script.module.starfleetresolve" version="1.4.58"/>
     <import addon="plugin.program.starfleetresolver" version="1.0.3"/>
-    <import addon="script.module.starfleetscrapers" version="1.3.174"/>
+    <import addon="script.module.starfleetscrapers" version="1.3.175"/>
     <import addon="script.module.resolveurl" version="5.1.206"/>
   </requires>
 
@@ -62,7 +62,9 @@
     <forum/>
     <website/>
     <source/>
-    <news>v2.3.746 - Live games: wrong channels and dead links are left out, OnDemand, Strikeout and Aura work again, and more links make it into the list.
+    <news>v2.3.747 - Live games: MethStreams works again (new address), and the TV channels a game airs on are no longer lost in a busy search.
+
+v2.3.746 - Live games: wrong channels and dead links are left out, OnDemand, Strikeout and Aura work again, and more links make it into the list.
 
 v2.3.745 - New source switches in Settings: TorrentClaw, Mapple and FlaxMovies.
 
@@ -486,7 +488,7 @@ v1.4.25 - New: when Use debrid is switched off in Starfleet, paired debrid accou
 </addon>
 <addon id="script.module.starfleetscrapers"
        name="Starfleet Scrapers"
-       version="1.3.174"
+       version="1.3.175"
        provider-name="HazMat">
   <requires>
     <import addon="xbmc.python" version="3.0.0"/>
@@ -506,7 +508,9 @@ v1.4.25 - New: when Use debrid is switched off in Starfleet, paired debrid accou
     <assets><icon>icon.png</icon></assets>
     <assets><fanart>fanart.jpg</fanart></assets>
     <license>GPL-3.0-or-later</license>
-    <news>v1.3.174 - Live games: streams hidden in GIF and WebP pictures now play (Aura), OnDemand and Strikeout repaired, Nuvio only lists the game itself, links a site refuses are left out, an expired link is renewed when it is picked, and the links found so far are kept when time runs out.
+    <news>v1.3.175 - Live games: MethStreams moved to its new address, and the TV channels a game airs on are listed as each one is ready.
+
+v1.3.174 - Live games: streams hidden in GIF and WebP pictures now play (Aura), OnDemand and Strikeout repaired, Nuvio only lists the game itself, links a site refuses are left out, an expired link is renewed when it is picked, and the links found so far are kept when time runs out.
 
 v1.3.173 - New: TorrentClaw (films and shows, debrid), Nuvio Live Sports (live games) and the players Mapple and FlaxMovies (HazMat apps). Faster: the live feeds of a game are checked all at once, so more of them make it into the list.
 
