@@ -28,7 +28,7 @@
   </addon>
   <addon id="plugin.video.starfleet"
        name="Starfleet"
-       version="2.3.752"
+       version="2.3.753"
        provider-name="HazMat">
 
   <requires>
@@ -40,7 +40,7 @@
     <import addon="pvr.iptvsimple" version="21.11.0" optional="true"/>
     <import addon="script.module.starfleetresolve" version="1.4.60"/>
     <import addon="plugin.program.starfleetresolver" version="1.0.3"/>
-    <import addon="script.module.starfleetscrapers" version="1.3.180"/>
+    <import addon="script.module.starfleetscrapers" version="1.3.181"/>
     <import addon="script.module.resolveurl" version="5.1.206"/>
   </requires>
 
@@ -62,7 +62,9 @@
     <forum/>
     <website/>
     <source/>
-    <news>v2.3.752 - Uses scrapers 1.3.180 (Vidora taken out: it answers with a one minute clip).
+    <news>v2.3.753 - New in Live TV: World TV, about 1,300 channels the other lists did not have a working copy of. Each one was opened and answered before it was added. Channels whose address no longer exists are left out of the other lists.
+
+v2.3.752 - Uses scrapers 1.3.180 (Vidora taken out: it answers with a one minute clip).
 
 v2.3.751 - New Live TV sources: isLiberty (about 6,900 checked channels in 26 groups) and Racing (Formula 1 and MotoGP channels). 14 new sport categories (Motorsports, World Basketball, World Baseball, AFL, Futsal, Table Tennis, Badminton, Winter Sports, Horse Racing, Water Polo, Field Hockey, Netball, Lacrosse, eSports), and every sport category, Live TV source and group now has a picture. Hold OK on a movie in Continue Watching to remove it, as shows already could.
 
@@ -502,7 +504,7 @@ v1.4.25 - New: when Use debrid is switched off in Starfleet, paired debrid accou
 </addon>
 <addon id="script.module.starfleetscrapers"
        name="Starfleet Scrapers"
-       version="1.3.180"
+       version="1.3.181"
        provider-name="HazMat">
   <requires>
     <import addon="xbmc.python" version="3.0.0"/>
@@ -522,7 +524,9 @@ v1.4.25 - New: when Use debrid is switched off in Starfleet, paired debrid accou
     <assets><icon>icon.png</icon></assets>
     <assets><fanart>fanart.jpg</fanart></assets>
     <license>GPL-3.0-or-later</license>
-    <news>v1.3.180 - Vidora taken out: it answers with a one minute clip instead of the film.
+    <news>v1.3.181 - World TV added (TVAtlas, TV Explorer and FreeTV Garden channels, each tested). 726 channel addresses that no longer exist are hidden from the other lists.
+
+v1.3.180 - Vidora taken out: it answers with a one minute clip instead of the film.
 
 v1.3.179 - Added isLiberty, Racing (Flive, RacingLap) and Full90. StreamEast, BuffStreams, RockyVideo, Footy and Score808 follow their new pages, and more sites fall back to a mirror address. Games go to their own sport instead of Other. Sports lists load faster (Strikeout 14 s to 2 s), and so do Kool, LG Channels and USTVNow.
 
