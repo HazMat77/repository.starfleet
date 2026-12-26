@@ -28,7 +28,7 @@
   </addon>
   <addon id="plugin.video.starfleet"
        name="Starfleet"
-       version="2.3.749"
+       version="2.3.750"
        provider-name="HazMat">
 
   <requires>
@@ -40,7 +40,7 @@
     <import addon="pvr.iptvsimple" version="21.11.0" optional="true"/>
     <import addon="script.module.starfleetresolve" version="1.4.59"/>
     <import addon="plugin.program.starfleetresolver" version="1.0.3"/>
-    <import addon="script.module.starfleetscrapers" version="1.3.177"/>
+    <import addon="script.module.starfleetscrapers" version="1.3.178"/>
     <import addon="script.module.resolveurl" version="5.1.206"/>
   </requires>
 
@@ -62,7 +62,9 @@
     <forum/>
     <website/>
     <source/>
-    <news>v2.3.749 - New source: Cyneva (several servers, 1080p, answers in about a second). Its switch is in Settings with the other free sources.
+    <news>v2.3.750 - Two web view players that did not hold up in testing were taken out again (MovieTV, Viduki).
+
+v2.3.749 - New source: Cyneva (several servers, 1080p, answers in about a second). Its switch is in Settings with the other free sources.
 
 v2.3.748 - New cast and crew card: the cover, the title and the faces with who they play, over the picture while a movie or episode loads and for its first 3 seconds (Settings can turn it off). New sources: HdHub, YaStream, AnimeGG and AnimeHeaven.
 
@@ -494,7 +496,7 @@ v1.4.25 - New: when Use debrid is switched off in Starfleet, paired debrid accou
 </addon>
 <addon id="script.module.starfleetscrapers"
        name="Starfleet Scrapers"
-       version="1.3.177"
+       version="1.3.178"
        provider-name="HazMat">
   <requires>
     <import addon="xbmc.python" version="3.0.0"/>
@@ -514,7 +516,9 @@ v1.4.25 - New: when Use debrid is switched off in Starfleet, paired debrid accou
     <assets><icon>icon.png</icon></assets>
     <assets><fanart>fanart.jpg</fanart></assets>
     <license>GPL-3.0-or-later</license>
-    <news>v1.3.177 - New source: Cyneva (several servers, 1080p). In the HazMat apps also Watchly and MovieTV (up to 4K), VidSrc and Viduki.
+    <news>v1.3.178 - MovieTV and Viduki were taken out again: they did not hold up in testing.
+
+v1.3.177 - New source: Cyneva (several servers, 1080p). In the HazMat apps also Watchly and MovieTV (up to 4K), VidSrc and Viduki.
 
 v1.3.176 - New sources: HdHub (direct files up to 4K), YaStream (720p, good for Asian dramas), AnimeGG and AnimeHeaven, and Vidly in the HazMat apps. Two dead sources removed.
 
