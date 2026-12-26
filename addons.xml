@@ -431,7 +431,7 @@ v2.3.215 - Fixed three real skin-navigation bugs found by live-testing on the Fi
 </addon>
   <addon id="script.module.starfleetresolve"
        name="Starfleet Resolver"
-       version="1.4.58"
+       version="1.4.59"
        provider-name="HazMat">
   <requires>
     <import addon="xbmc.python" version="3.0.0"/>
@@ -450,7 +450,9 @@ v2.3.215 - Fixed three real skin-navigation bugs found by live-testing on the Fi
     <description lang="en">Resolves video player and host addresses to playable streams. Covers sports, live and adult hosts that other resolvers do not, and falls back to ResolveURL for every host it knows.</description>
     <platform>all</platform>
     <license>GPL-3.0-or-later</license>
-    <news>v1.4.58 - The host resolvers load one by one, so one that cannot load no longer takes the others with it.
+    <news>v1.4.59 - Ten more Vidara addresses, one more SecVideo address and pixeldrain.dev now open.
+
+v1.4.58 - The host resolvers load one by one, so one that cannot load no longer takes the others with it.
 
 v1.4.57 - Fixed: links that are a video file already were downloaded in full before playing (Vjav and similar sites). YouJizz plays again.
 
