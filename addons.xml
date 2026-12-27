@@ -1076,7 +1076,7 @@ v1.0.0 - First Starfleet release: build home menu sections and widgets into the 
         </assets>
     </extension>
 </addon>
-<addon id="plugin.program.starfleetmigrator" name="Starfleet Migrator" version="1.0.3" provider-name="HazMat">
+<addon id="plugin.program.starfleetmigrator" name="Starfleet Migrator" version="1.0.4" provider-name="HazMat">
   <requires>
     <import addon="xbmc.python" version="3.0.0"/>
   </requires>
@@ -1093,7 +1093,8 @@ v1.0.0 - First Starfleet release: build home menu sections and widgets into the 
     <description lang="en_GB">For builders. Install your build in Kodi 21 with any wizard, then open this in Kodi 22 on the same device and pick the build. The skin, its menus and shortcuts, add-ons and settings are moved over and made ready for Kodi 22. Try it, then save it as a zip for your wizard. When you are finished it can delete the build from both Kodis, so you can start on the next one. Moving a build never changes your Kodi 21.</description>
     <platform>all</platform>
     <license>GPL-2.0-or-later</license>
-    <news>v1.0.3 - Builds now use the new Skin Shortcuts of Kodi 22 itself, with all of their menus, submenus and widgets. Skin Shortcuts Classic is no longer added. Builds moved before: select Repair the build in this Kodi.
+    <news>v1.0.4 - Backgrounds and widgets also come along in skins that spell their settings with other capital letters.
+v1.0.3 - Builds now use the new Skin Shortcuts of Kodi 22 itself, with all of their menus, submenus and widgets. Skin Shortcuts Classic is no longer added. Builds moved before: select Repair the build in this Kodi.
 v1.0.2 - Delete the builds: empties Kodi 21 and Kodi 22 for the next build. Your wizard stays in Kodi 21.
 v1.0.1 - Windows: Kodi 22 now closes fully with builds whose add-ons do not stop when asked. Step by step instructions in the program.
 v1.0.0 - First version.</news>
