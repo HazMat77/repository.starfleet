@@ -1072,4 +1072,24 @@ v1.0.0 - First Starfleet release: build home menu sections and widgets into the 
         </assets>
     </extension>
 </addon>
+<addon id="plugin.program.starfleetmigrator" name="Starfleet Migrator" version="1.0.0" provider-name="HazMat">
+  <requires>
+    <import addon="xbmc.python" version="3.0.0"/>
+  </requires>
+  <extension point="xbmc.python.script" library="default.py">
+    <provides>executable</provides>
+  </extension>
+  <extension point="xbmc.service" library="service.py"/>
+  <extension point="xbmc.addon.metadata">
+    <assets>
+      <icon>icon.png</icon>
+      <fanart>fanart.jpg</fanart>
+    </assets>
+    <summary lang="en_GB">Moves a Kodi 21 build to Kodi 22 with its menus intact</summary>
+    <description lang="en_GB">For builders. Install your build in Kodi 21 with any wizard, then open this in Kodi 22 on the same device and pick the build. The skin, its menus and shortcuts, add-ons and settings are moved over and made ready for Kodi 22. Try it, then save it as a zip for your wizard. Kodi 21 is never changed.</description>
+    <platform>all</platform>
+    <license>GPL-2.0-or-later</license>
+    <news>v1.0.0 - First version.</news>
+  </extension>
+</addon>
 </addons>
