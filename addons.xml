@@ -28,7 +28,7 @@
   </addon>
   <addon id="plugin.video.starfleet"
        name="Starfleet"
-       version="2.3.757"
+       version="2.3.758"
        provider-name="HazMat">
 
   <requires>
@@ -62,7 +62,9 @@
     <forum/>
     <website/>
     <source/>
-    <news>v2.3.757 - More free links. New sources: FzMovies (movies), TvSeries.in (series) and AniHQ (anime, 1080p, sub and dub), each with its own switch in the settings. RiveStream asks its new servers, up to 4K. Shows that shared their number with a film (Breaking Bad and others) find their free links again.
+    <news>v2.3.758 - New lists for the home screen of a skin: new episodes, new seasons and new series; the most played radio stations; and the favorites you saved in any of your video add-ons, together in one list. A title can be taken off its favorites from that list.
+
+v2.3.757 - More free links. New sources: FzMovies (movies), TvSeries.in (series) and AniHQ (anime, 1080p, sub and dub), each with its own switch in the settings. RiveStream asks its new servers, up to 4K. Shows that shared their number with a film (Breaking Bad and others) find their free links again.
 
 v2.3.756 - Adult: Recently Added and New Releases now list only films that have a source, newest first, and so do the Home rows, Best Sellers and the Full Library. The lists open faster. Without a debrid service only films with a free full-length stream are shown.
 
@@ -859,19 +861,21 @@ v1.3.102 - Fixed: Usenet (NZB) results now show for Premiumize and TorBox users 
         </assets>
     </extension>
 </addon>
-  <addon id="plugin.program.hazmatwizard" name="HazMat Wizard" version="1.1.0" provider-name="HazMat77">
+  <addon id="plugin.program.hazmatwizard" name="HazMat Wizard" version="2.0.0" provider-name="HazMat77">
     <requires>
-        <import addon="xbmc.python" version="3.0.0" />
+        <import addon="xbmc.python" version="3.0.0"/>
     </requires>
     <extension point="xbmc.python.script" library="default.py">
         <provides>executable</provides>
     </extension>
+    <extension point="xbmc.service" library="service.py"/>
     <extension point="xbmc.addon.metadata">
-        <summary lang="en_GB">Get the HazMat skins and the Starfleet plugin from one screen.</summary>
-        <description lang="en_GB">HazMat Wizard downloads HazMat skins made for Kodi 21 and 22 and the Starfleet plugin from the HazMat repository, and has maintenance tools: clean-ups, speed test, backup and restore, buffering setup, device info, update check, error viewer and clear userdata. Builds will be added later.</description>
+        <summary lang="en_GB">Builds, HazMat skins, Starfleet and tools that keep Kodi quick.</summary>
+        <description lang="en_GB">HazMat Wizard installs complete builds for Kodi 21 and Kodi 22, HazMat skins and the Starfleet plugin. Its maintenance tools clean Kodi by themselves every time it starts, optimize the settings for your device, test the connection, repair add-ons, back up and restore, and more.</description>
         <platform>all</platform>
         <license>CC-BY-SA-4.0</license>
-        <news>1.1.0 - Maintenance tools: clear cache, packages and thumbnails, speed test, backup and restore, buffering setup, device info, check for updates, error viewer and clear userdata.
+        <news>2.0.0 - New look. Builds: pick one, look at its pictures, choose Kodi 21 or Kodi 22, and install it with or without keeping your sign-ins and favorites. New tools: auto clean every time Kodi starts, one-press clean, optimize this device (with undo), clear add-on caches, compact databases, connection check, repair add-ons, rebuild menus, delete box IDs, fresh start and force close.
+1.1.0 - Maintenance tools: clear cache, packages and thumbnails, speed test, backup and restore, buffering setup, device info, check for updates, error viewer and clear userdata.
 1.0.0 - First version: skins and the Starfleet plugin.</news>
         <assets>
             <icon>resources/icon.png</icon>

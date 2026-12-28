@@ -1,0 +1,49 @@
+{
+ "format": 1,
+ "builds": [
+  {
+   "id": "hazmat-covert",
+   "name": "HazMat Covert",
+   "version": "1.0.0",
+   "date": "December 2026",
+   "about": "Movies, TV shows, sports, anime, kids, radio and 24/7 channels, each with its own page of apps, rows and trailers.",
+   "text": "Every section has its own page: the apps that have it, and rows from the app you highlight. Trailers play by themselves in the corner. Favorites saved in any app come together in My List.[CR][CR]Inside: Starfleet, Gratis Red, Gears, The Crew, POV, Umbrella, Red Light, The Loop, Mad Titan, SportHD, LoopTV and Dailymotion.",
+   "pictures": [
+    "covert-movies.jpg",
+    "covert-tvshows.jpg",
+    "covert-mylist.jpg",
+    "covert-sports.jpg",
+    "covert-anime.jpg",
+    "covert-kids.jpg",
+    "covert-radio.jpg",
+    "covert-247.jpg"
+   ],
+   "captions": [
+    "Movies: trending, new, and a trailer by itself",
+    "TV Shows: new episodes first",
+    "My List: favorites from every app",
+    "Sports: leagues from every sports app",
+    "Anime",
+    "Kids",
+    "Radio: the most played stations",
+    "24/7 channels"
+   ],
+   "versions": {
+    "21": {
+     "version": "1.0.0",
+     "url": "https://github.com/HazMat77/repository.starfleet/releases/download/builds-covert-1.0.0/hazmat-covert-1.0.0-kodi21.zip",
+     "size": 139572147,
+     "unpacked": 206911247,
+     "sha256": "2a34d4b5f94ee28bde217a1352261ecc765f553fd8b1a1bfd8e810acf6d393e7"
+    },
+    "22": {
+     "version": "1.0.0",
+     "url": "https://github.com/HazMat77/repository.starfleet/releases/download/builds-covert-1.0.0/hazmat-covert-1.0.0-kodi22.zip",
+     "size": 139868836,
+     "unpacked": 207631483,
+     "sha256": "25c3d0256ba2b0a7ffe558b8ad9f179824c91bff50b4d4caa22035b91f2c73cb"
+    }
+   }
+  }
+ ]
+}
