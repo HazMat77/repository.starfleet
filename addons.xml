@@ -449,7 +449,7 @@ v2.3.215 - Fixed three real skin-navigation bugs found by live-testing on the Fi
 </addon>
   <addon id="script.module.starfleetresolve"
        name="Starfleet Resolver"
-       version="1.4.60"
+       version="1.4.61"
        provider-name="HazMat">
   <requires>
     <import addon="xbmc.python" version="3.0.0"/>
@@ -468,7 +468,9 @@ v2.3.215 - Fixed three real skin-navigation bugs found by live-testing on the Fi
     <description lang="en">Resolves video player and host addresses to playable streams. Covers sports, live and adult hosts that other resolvers do not, and falls back to ResolveURL for every host it knows.</description>
     <platform>all</platform>
     <license>GPL-3.0-or-later</license>
-    <news>v1.4.60 - New: Full90. ogo.st and hitcast.click addresses added.
+    <news>v1.4.61 - Trailers play to the end. YouTube hands out only about the first minute of a trailer, so the resolver now plays the same trailer from Rotten Tomatoes, up to 1080p. When there is no copy there, it plays what YouTube gives, as before.
+
+v1.4.60 - New: Full90. ogo.st and hitcast.click addresses added.
 
 v1.4.59 - Ten more Vidara addresses, one more SecVideo address and pixeldrain.dev now open.
 
