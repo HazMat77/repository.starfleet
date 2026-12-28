@@ -4,7 +4,7 @@
   {
    "id": "hazmat-covert",
    "name": "HazMat Covert",
-   "version": "1.0.2",
+   "version": "1.0.3",
    "date": "December 2026",
    "about": "Movies, TV shows, sports, anime, kids, radio and 24/7 channels, each with its own page of apps, rows and trailers.",
    "text": "Every section has its own page: the apps that have it, and rows from the app you highlight. Trailers play by themselves in the corner. Favorites saved in any app come together in My List.[CR][CR]Inside: Starfleet, Gratis Red, Gears, The Crew, POV, Umbrella, Red Light, The Loop, Mad Titan, SportHD, LoopTV and Dailymotion.",
@@ -30,19 +30,28 @@
    ],
    "versions": {
     "21": {
-     "version": "1.0.2",
-     "url": "https://github.com/HazMat77/repository.starfleet/releases/download/builds-covert-1.0.2/hazmat-covert-1.0.2-kodi21.zip",
-     "size": 137889637,
-     "unpacked": 205156409,
-     "sha256": "0c1d830aec940df9e381123d29b693590c02a2dc1781c9be378eeb544201953c"
+     "version": "1.0.3",
+     "url": "https://github.com/HazMat77/repository.starfleet/releases/download/builds-covert-1.0.3/hazmat-covert-1.0.3-kodi21.zip",
+     "size": 137910581,
+     "unpacked": 205217838,
+     "sha256": "379e7253bb5216ea9bb3389e3d10026aae52953241854e7541ceb18c5ad0fddb"
     },
     "22": {
-     "version": "1.0.2",
-     "url": "https://github.com/HazMat77/repository.starfleet/releases/download/builds-covert-1.0.2/hazmat-covert-1.0.2-kodi22.zip",
-     "size": 138187221,
-     "unpacked": 205906384,
-     "sha256": "3ad9b10c80718d12942ba09100ec3212f1f5eeb8ed9a609716838216471bb029"
+     "version": "1.0.3",
+     "url": "https://github.com/HazMat77/repository.starfleet/releases/download/builds-covert-1.0.3/hazmat-covert-1.0.3-kodi22.zip",
+     "size": 138208162,
+     "unpacked": 205967813,
+     "sha256": "ce0847e2836d8b8610eccd5999a2bfee1e2dcddf369e1368b500787081ddc35e"
     }
+   },
+   "news": "Gears now uses Starfleet Resolver, and the wizard has new tools.",
+   "retired": {
+    "addons": [
+     "repository.gearheads2"
+    ],
+    "sources": [
+     "racing on demand"
+    ]
    }
   }
  ]
