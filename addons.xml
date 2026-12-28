@@ -861,7 +861,7 @@ v1.3.102 - Fixed: Usenet (NZB) results now show for Premiumize and TorBox users 
         </assets>
     </extension>
 </addon>
-  <addon id="plugin.program.hazmatwizard" name="HazMat Wizard" version="2.0.0" provider-name="HazMat77">
+  <addon id="plugin.program.hazmatwizard" name="HazMat Wizard" version="2.0.1" provider-name="HazMat77">
     <requires>
         <import addon="xbmc.python" version="3.0.0"/>
     </requires>
@@ -874,7 +874,8 @@ v1.3.102 - Fixed: Usenet (NZB) results now show for Premiumize and TorBox users 
         <description lang="en_GB">HazMat Wizard installs complete builds for Kodi 21 and Kodi 22, HazMat skins and the Starfleet plugin. Its maintenance tools clean Kodi by themselves every time it starts, optimize the settings for your device, test the connection, repair add-ons, back up and restore, and more.</description>
         <platform>all</platform>
         <license>CC-BY-SA-4.0</license>
-        <news>2.0.0 - New look. Builds: pick one, look at its pictures, choose Kodi 21 or Kodi 22, and install it with or without keeping your sign-ins and favorites. New tools: auto clean every time Kodi starts, one-press clean, optimize this device (with undo), clear add-on caches, compact databases, connection check, repair add-ons, rebuild menus, delete box IDs, fresh start and force close.
+        <news>2.0.1 - The automatic clean no longer makes an add-on update fail right after Kodi starts.
+2.0.0 - New look. Builds: pick one, look at its pictures, choose Kodi 21 or Kodi 22, and install it with or without keeping your sign-ins and favorites. New tools: auto clean every time Kodi starts, one-press clean, optimize this device (with undo), clear add-on caches, compact databases, connection check, repair add-ons, rebuild menus, delete box IDs, fresh start and force close.
 1.1.0 - Maintenance tools: clear cache, packages and thumbnails, speed test, backup and restore, buffering setup, device info, check for updates, error viewer and clear userdata.
 1.0.0 - First version: skins and the Starfleet plugin.</news>
         <assets>
@@ -883,12 +884,13 @@ v1.3.102 - Fixed: Usenet (NZB) results now show for Premiumize and TorBox users 
         </assets>
     </extension>
 </addon>
-  <addon id="script.skin.starfleetbuilder" name="Starfleet Skin Builder" version="1.3.1" provider-name="HazMat">
+  <addon id="script.skin.starfleetbuilder" name="Starfleet Skin Builder" version="2.0.0" provider-name="HazMat">
     <requires>
-        <import addon="xbmc.python" version="3.0.0" />
-        <import addon="xbmc.addon" version="20.0.0" />
-        <import addon="script.module.starfleetresolve" />
-        <import addon="script.module.starfleetscrapers" version="1.3.140" />
+        <import addon="xbmc.python" version="3.0.0"/>
+        <import addon="xbmc.addon" version="20.0.0"/>
+        <import addon="script.module.starfleetresolve"/>
+        <import addon="script.module.starfleetscrapers" version="1.3.140"/>
+        <import addon="plugin.program.starfleetmigrator" version="1.1.3" optional="true"/>
     </requires>
     <extension point="xbmc.python.script" library="default.py">
         <provides>executable</provides>
@@ -896,17 +898,28 @@ v1.3.102 - Fixed: Usenet (NZB) results now show for Premiumize and TorBox users 
     <extension point="xbmc.python.pluginsource" library="plugin.py">
         <provides>video</provides>
     </extension>
-    <extension point="xbmc.service" library="service.py" />
+    <extension point="xbmc.service" library="service.py"/>
     <extension point="xbmc.addon.metadata">
-        <summary lang="en_GB">Starfleet Skin Builder: home menu sections and widgets for the skin you use, plus a glass effect for every widget, auto-play trailers and combined lists with no duplicates</summary>
-        <description lang="en_GB">Pick any installed skin, rename its main menu items and add shortcuts (add-ons, add-on sections, library lists, combined lists), then Generate rewrites the skin and reloads it. Settings: a glass effect that puts each widget in its own glass case, and auto-play trailers inside the skin through Starfleet Resolver. Create home menu sections and widgets and put them into the skin you are using in one step. Combined lists join several lists, drop the duplicate movies and shows, fill in missing artwork and summaries from TMDB, and when you open an item a dialog lists every source that has it so you can choose.</description>
+        <summary lang="en_GB">Make your own Kodi build in five steps: skin, sections, menu, look, build zip. For Kodi 21 and Kodi 22.</summary>
+        <description lang="en_GB">Choose a skin, switch on the sections you want (Movies, TV Shows, My List, Sports, Anime, Kids, Radio, 24/7 or your own) and the builder puts them into the menu of the skin. Every section has a page with its apps, rows of titles for each app, details and trailers that play by themselves.
+
+It writes the Skin Shortcuts menu of Kodi 21 or the new one of Kodi 22, or the menu of the skin itself when it has no Skin Shortcuts. The skin's own menu can be put back at any time.
+
+The last step makes the build zip for Kodi 21, Kodi 22 or both, without sign-ins and box IDs. Install it with HazMat Wizard.</description>
         <platform>all</platform>
         <license>GPL-2.0-or-later</license>
         <assets>
             <icon>icon.png</icon>
             <fanart>fanart.jpg</fanart>
         </assets>
-        <news>v1.3.1 - Highlight a menu item that has a page (Movies, TV Shows and so on) and its rows of widgets show on the Home screen right away: TMDB categories or add-on lists, posters and details, Right key to go into them, click to play through the page's chosen sources. Works with skins that draw their menu as buttons (Covert and its relatives); other skins still open the page when the item is clicked.
+        <news>v2.0.0 - A new builder with a simple window: choose a skin, choose the sections, put them into the menu, make the build zip. For skins with Skin Shortcuts and skins without.
+- Sections: Movies, TV Shows, My List, Sports, Anime, Kids, Radio, 24/7 and your own. Each has a page with its apps, up to four rows per app, details, trailers that play by themselves, and buttons for install from zip, install from repository, resolvers and the file manager.
+- It knows the lists of Starfleet, Gratis Red, Gears, The Crew, POV, Red Light, Umbrella, Mad Titan, The Loop and SportHD, and can look through your other add-ons.
+- Menus: Skin Shortcuts from Kodi 21, Skin Shortcuts from Kodi 22, or the menu of the skin itself.
+- Make the build zip for Kodi 21, Kodi 22 or both. Sign-ins and box IDs are left out.
+- Everything from version 1 is still there under "Change the menu by hand" and "More for this skin".
+v1.3.2 - Lines of widgets on screen at once (the page's own view, and its Home-screen shelf while a menu button is highlighted) can now go up to 5, not just 3 - change it under "Lines shown at once" when customising the page.
+v1.3.1 - Highlight a menu item that has a page (Movies, TV Shows and so on) and its rows of widgets show on the Home screen right away: TMDB categories or add-on lists, posters and details, Right key to go into them, click to play through the page's chosen sources. Works with skins that draw their menu as buttons (Covert and its relatives); other skins still open the page when the item is clicked.
 v1.3.0 - Full customisation of what a menu item opens. Choose "Make it open my own page": pick the lines of widgets (several TMDB categories and genres, installed add-ons or their sections), how many lines show at once and how many titles each has, whether posters and summaries come from TMDB or the list itself, and which Starfleet scrapers (one or several) the links come from. Works under every skin.
 v1.2.2 - Fix: skins that draw their main menu as a column of buttons (Covert, Dropzone, Flix, Adrenaline and the like) can now be edited: TV Shows, Movies, Live TV and the rest can be renamed and shortcuts added after them.
 v1.2.1 - Trailers have a full screen toggle: on, the trailer fills the screen behind the skin; off, it plays in a window (corner of your choice). Anything finer is a few lines in the skin's Home.xml, marked with a comment.
