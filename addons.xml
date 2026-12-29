@@ -28,7 +28,7 @@
   </addon>
   <addon id="plugin.video.starfleet"
        name="Starfleet"
-       version="2.3.759"
+       version="2.3.760"
        provider-name="HazMat">
 
   <requires>
@@ -62,7 +62,9 @@
     <forum/>
     <website/>
     <source/>
-    <news>v2.3.759 - New lists for the home screen of a skin: Continue Watching, with what you are in the middle of in every video add-on, and the lists of Trakt, Simkl, MDBList, TMDB, WeTrakr and PunchPlay from whichever add-on they are paired in. New: Pair a tracker, which opens the sign-in of the add-on you choose. WeTrakr now works both ways: your watched titles, plan to watch, next episodes and resume points come back from it, and it follows the watched percentage you set on wetrakr.com. New free sources: Jupiter, Plavio and AnyMovies. Links are in English unless you pick other languages in Settings, and an episode no longer opens another season or episode.
+    <news>v2.3.760 - EZTV is taken out of the sources: its name is used to spread programs that infect Windows. Releases under that name no longer show up from any other source either.
+
+v2.3.759 - New lists for the home screen of a skin: Continue Watching, with what you are in the middle of in every video add-on, and the lists of Trakt, Simkl, MDBList, TMDB, WeTrakr and PunchPlay from whichever add-on they are paired in. New: Pair a tracker, which opens the sign-in of the add-on you choose. WeTrakr now works both ways: your watched titles, plan to watch, next episodes and resume points come back from it, and it follows the watched percentage you set on wetrakr.com. New free sources: Jupiter, Plavio and AnyMovies. Links are in English unless you pick other languages in Settings, and an episode no longer opens another season or episode.
 
 v2.3.758 - New lists for the home screen of a skin: new episodes, new seasons and new series; the most played radio stations; and the favorites you saved in any of your video add-ons, together in one list. A title can be taken off its favorites from that list.
 
@@ -518,7 +520,7 @@ v1.4.25 - New: when Use debrid is switched off in Starfleet, paired debrid accou
 </addon>
 <addon id="script.module.starfleetscrapers"
        name="Starfleet Scrapers"
-       version="1.3.186"
+       version="1.3.187"
        provider-name="HazMat">
   <requires>
     <import addon="xbmc.python" version="3.0.0"/>
@@ -538,7 +540,9 @@ v1.4.25 - New: when Use debrid is switched off in Starfleet, paired debrid accou
     <assets><icon>icon.png</icon></assets>
     <assets><fanart>fanart.jpg</fanart></assets>
     <license>GPL-3.0-or-later</license>
-    <news>v1.3.186 - Right episode, right language: a season pack is only offered for its own season, a pack never plays another episode, and links are in English unless you choose other languages (dubs whose names do not say so are recognised too). New free sources: Jupiter (movies and shows, 1080p), Plavio (direct files, 720p and 1080p), the films of the Internet Archive and AnyMovies (movies). Each one has its own switch. Many more torrent links: Torlock, TorrentGalaxy, Bitsearch and AIOStreams answer again and bring several times as many, and Pirate Bay also searches its HD and 4K shelves.
+    <news>v1.3.187 - EZTV is taken out: its name is used to spread programs that infect Windows. Releases under that name are left out on every other site too, and so is anything that ends like a program (exe, scr, msi, lnk) or a disc image instead of a video.
+
+v1.3.186 - Right episode, right language: a season pack is only offered for its own season, a pack never plays another episode, and links are in English unless you choose other languages (dubs whose names do not say so are recognised too). New free sources: Jupiter (movies and shows, 1080p), Plavio (direct files, 720p and 1080p), the films of the Internet Archive and AnyMovies (movies). Each one has its own switch. Many more torrent links: Torlock, TorrentGalaxy, Bitsearch and AIOStreams answer again and bring several times as many, and Pirate Bay also searches its HD and 4K shelves.
 
 v1.3.185 - New free sources: FzMovies (movies up to 720p), TvSeries.in (series) and AniHQ (anime in 1080p, sub and dub). RiveStream: seven new servers, up to 4K, and links in another language now say so. SRSTop: BstSrs is asked when it has nothing. Fixed: a show listed under the same IMDb number as a film was looked up as the film, so no free site found it (Breaking Bad: 0 links before, 22 now). Anime: a mini-series is no longer taken for the main series.
 
