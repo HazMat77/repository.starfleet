@@ -4,7 +4,7 @@
   {
    "id": "hazmat-covert",
    "name": "HazMat Covert",
-   "version": "1.0.4",
+   "version": "1.0.5",
    "date": "December 2026",
    "about": "Movies, TV shows, sports, anime, kids, radio and 24/7 channels, each with its own page of apps, rows and trailers.",
    "text": "Every section has its own page: the apps that have it, and rows from the app you highlight. Trailers play by themselves in the corner. Favorites saved in any app come together in My List.[CR][CR]Inside: Starfleet, Gratis Red, Gears, The Crew, POV, Umbrella, Red Light, The Loop, Mad Titan, SportHD, LoopTV and Dailymotion.",
@@ -37,14 +37,14 @@
      "sha256": "b5c9ca3a2928ae1fbdeabf1a9b9786bef20a270236c8d11c60b55ebf8b6369b2"
     },
     "22": {
-     "version": "1.0.4",
-     "url": "https://github.com/HazMat77/repository.starfleet/releases/download/builds-covert-1.0.4/hazmat-covert-1.0.4-kodi22.zip",
-     "size": 136695927,
-     "unpacked": 203199917,
-     "sha256": "30e841703d4aedf0832dc1226c97463f1ab7a7d70249951f7780529b39ffe283"
+     "version": "1.0.5",
+     "url": "https://github.com/HazMat77/repository.starfleet/releases/download/builds-covert-1.0.5/hazmat-covert-1.0.5-kodi22.zip",
+     "size": 136515220,
+     "unpacked": 203193073,
+     "sha256": "44e8fede3bb34059affbde88a6f9f1ae1cfa1fbc87c51527196fb940cecf2b40"
     }
    },
-   "news": "Continue Watching in the main menu, your Trakt, Simkl and other lists in My List, and Umbrella, Red Light and POV work with the accounts you paired.",
+   "news": "Kodi 22: the main menu could stop for good while its rows were still loading. That is fixed. Kodi 21 does not have this and stays on 1.0.4.",
    "retired": {
     "addons": [
      "repository.gearheads2"
@@ -52,6 +52,55 @@
     "sources": [
      "racing on demand"
     ]
+   }
+  },
+  {
+   "id": "hazmat-zion",
+   "name": "HazMat Zion",
+   "version": "1.0.0",
+   "date": "December 2026",
+   "about": "A bright, simple look with ten sections, each with its own page of apps, rows and trailers.",
+   "text": "Every section has its own page: the apps that have it, and rows from the app you highlight. Trailers play by themselves in the corner. HazMat Wizard is in the main menu and on every page.[CR][CR]Inside: Starfleet, Gratis Red, Gears, The Crew, POV, Umbrella, Red Light, Homelander, The Archives, The Chains, The Loop, Mad Titan, SportHD, WatchNixtoons2 and more.",
+   "pictures": [
+    "zion-home.jpg",
+    "zion-movies.jpg",
+    "zion-tvshows.jpg",
+    "zion-sports.jpg",
+    "zion-anime.jpg",
+    "zion-kids.jpg",
+    "zion-radio.jpg",
+    "zion-apps.jpg"
+   ],
+   "captions": [
+    "The main menu",
+    "Movies: trending, new, and a trailer by itself",
+    "TV Shows: new episodes first",
+    "Sports: leagues from every sports app",
+    "Anime",
+    "Kids",
+    "Radio: the most played stations",
+    "Apps, and buttons to install more"
+   ],
+   "versions": {
+    "21": {
+     "version": "1.0.0",
+     "url": "https://github.com/HazMat77/repository.starfleet/releases/download/builds-zion-1.0.0/hazmat-zion-1.0.0-kodi21.zip",
+     "size": 177091162,
+     "unpacked": 272784833,
+     "sha256": "bf5a13d6ca48ba48686a4c6c6f1325b33bb4eb2fbc8aaeb5a9ec0eb40012d08a"
+    },
+    "22": {
+     "version": "1.0.0",
+     "url": "https://github.com/HazMat77/repository.starfleet/releases/download/builds-zion-1.0.0/hazmat-zion-1.0.0-kodi22.zip",
+     "size": 177395358,
+     "unpacked": 273848073,
+     "sha256": "0558cd336280da6efa56add46bb7575492331542f1c63bb9a4df0c7730560c9b"
+    }
+   },
+   "news": "The first version.",
+   "retired": {
+    "addons": [],
+    "sources": []
    }
   }
  ]

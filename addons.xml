@@ -28,7 +28,7 @@
   </addon>
   <addon id="plugin.video.starfleet"
        name="Starfleet"
-       version="2.3.760"
+       version="2.3.761"
        provider-name="HazMat">
 
   <requires>
@@ -62,7 +62,9 @@
     <forum/>
     <website/>
     <source/>
-    <news>v2.3.760 - EZTV is taken out of the sources: its name is used to spread programs that infect Windows. Releases under that name no longer show up from any other source either.
+    <news>v2.3.761 - No more loading window over the screen when a list of Starfleet fills a row on the Home screen of a skin, such as anime, radio and channels.
+
+v2.3.760 - EZTV is taken out of the sources: its name is used to spread programs that infect Windows. Releases under that name no longer show up from any other source either.
 
 v2.3.759 - New lists for the home screen of a skin: Continue Watching, with what you are in the middle of in every video add-on, and the lists of Trakt, Simkl, MDBList, TMDB, WeTrakr and PunchPlay from whichever add-on they are paired in. New: Pair a tracker, which opens the sign-in of the add-on you choose. WeTrakr now works both ways: your watched titles, plan to watch, next episodes and resume points come back from it, and it follows the watched percentage you set on wetrakr.com. New free sources: Jupiter, Plavio and AnyMovies. Links are in English unless you pick other languages in Settings, and an episode no longer opens another season or episode.
 
@@ -894,7 +896,7 @@ v1.3.102 - Fixed: Usenet (NZB) results now show for Premiumize and TorBox users 
         </assets>
     </extension>
 </addon>
-  <addon id="script.skin.starfleetbuilder" name="Starfleet Skin Builder" version="2.0.2" provider-name="HazMat">
+  <addon id="script.skin.starfleetbuilder" name="Starfleet Skin Builder" version="2.1.0" provider-name="HazMat">
     <requires>
         <import addon="xbmc.python" version="3.0.0"/>
         <import addon="xbmc.addon" version="20.0.0"/>
@@ -922,7 +924,14 @@ The last step makes the build zip for Kodi 21, Kodi 22 or both, without sign-ins
             <icon>icon.png</icon>
             <fanart>fanart.jpg</fanart>
         </assets>
-        <news>v2.0.2 - A build now always comes with the players its add-ons need, such as InputStream Adaptive, also when they are missing in the Kodi it was made in.
+        <news>v2.1.0 - Do it all for me: one button gives every app its best scrapers, makes all sections and puts them into the menu.
+- New step for the scrapers: see and choose what Umbrella, Red Light, POV, The Archives and The Chains search with, and let Gears use the debrid accounts of Starfleet Resolver.
+- New sections: Continue Watching and Apps. My List now also has your trackers, such as Trakt and Simkl.
+- HazMat Wizard gets a shortcut in the menu and on every section page, next to new buttons to pair trackers.
+- Kodi 22 could stop for good when you went through the main menu while its rows were still loading. Builds for Kodi 22 no longer have that.
+- It now knows Homelander, The Archives, The Chains, WatchNixtoons2, Cartoons.gr, Loop TV, Loop Guide, Ghost 24/7 and MP3 Streams.
+
+v2.0.2 - A build now always comes with the players its add-ons need, such as InputStream Adaptive, also when they are missing in the Kodi it was made in.
 
 v2.0.1 - Making a zip no longer stops on Kodi 21 when another add-on uses its database at the same moment.
 
@@ -1109,7 +1118,7 @@ v1.0.0 - First Starfleet release: build home menu sections and widgets into the 
         </assets>
     </extension>
 </addon>
-<addon id="plugin.program.starfleetmigrator" name="Starfleet Migrator" version="1.1.5" provider-name="HazMat">
+<addon id="plugin.program.starfleetmigrator" name="Starfleet Migrator" version="1.1.6" provider-name="HazMat">
   <requires>
     <import addon="xbmc.python" version="3.0.0"/>
   </requires>
@@ -1126,7 +1135,9 @@ v1.0.0 - First Starfleet release: build home menu sections and widgets into the 
     <description lang="en_GB">For builders. Install your build in Kodi 21 with any wizard, then open this in Kodi 22 on the same device and pick the build. The skin, its menus and shortcuts, add-ons and settings are moved over and made ready for Kodi 22. Try it, then save it as a zip for your wizard. When you are finished it can delete the build from both Kodis, so you can start on the next one. Its tools install Kodi 21 or 22 for you on a Windows PC, zip a Kodi 22 build, move only a skin or an add-on, and delete the box ids of The Loop, Mad Titan and Torque Lite. Moving a build never changes your Kodi 21.</description>
     <platform>all</platform>
     <license>GPL-2.0-or-later</license>
-    <news>v1.1.5 - Moving a build is quicker: checking the add-ons for Kodi 22 takes about half the time.
+    <news>v1.1.6 - Kodi 22 could stop for good when you went through the main menu while its rows were still loading. The skin is made ready for that now. A build that is already in Kodi 22: select Repair the build in this Kodi.
+
+v1.1.5 - Moving a build is quicker: checking the add-ons for Kodi 22 takes about half the time.
 
 v1.1.4 - A migration no longer stops on Kodi 21 when another add-on uses its database at the same moment.
 
