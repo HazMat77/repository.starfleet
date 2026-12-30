@@ -4,7 +4,7 @@
   {
    "id": "hazmat-covert",
    "name": "HazMat Covert",
-   "version": "1.0.5",
+   "version": "1.0.6",
    "date": "December 2026",
    "about": "Movies, TV shows, sports, anime, kids, radio and 24/7 channels, each with its own page of apps, rows and trailers.",
    "text": "Every section has its own page: the apps that have it, and rows from the app you highlight. Trailers play by themselves in the corner. Favorites saved in any app come together in My List.[CR][CR]Inside: Starfleet, Gratis Red, Gears, The Crew, POV, Umbrella, Red Light, The Loop, Mad Titan, SportHD, LoopTV and Dailymotion.",
@@ -30,21 +30,21 @@
    ],
    "versions": {
     "21": {
-     "version": "1.0.4",
-     "url": "https://github.com/HazMat77/repository.starfleet/releases/download/builds-covert-1.0.4/hazmat-covert-1.0.4-kodi21.zip",
-     "size": 136398065,
-     "unpacked": 202456114,
-     "sha256": "b5c9ca3a2928ae1fbdeabf1a9b9786bef20a270236c8d11c60b55ebf8b6369b2"
+     "version": "1.0.6",
+     "url": "https://github.com/HazMat77/repository.starfleet/releases/download/builds-covert-1.0.6/hazmat-covert-1.0.6-kodi21.zip",
+     "size": 135967207,
+     "unpacked": 202490240,
+     "sha256": "cec816a4cad63d878aab48d36aefba3944dc827fbf73854197473bd7d5a4e43a"
     },
     "22": {
-     "version": "1.0.5",
-     "url": "https://github.com/HazMat77/repository.starfleet/releases/download/builds-covert-1.0.5/hazmat-covert-1.0.5-kodi22.zip",
-     "size": 136515220,
-     "unpacked": 203193073,
-     "sha256": "44e8fede3bb34059affbde88a6f9f1ae1cfa1fbc87c51527196fb940cecf2b40"
+     "version": "1.0.6",
+     "url": "https://github.com/HazMat77/repository.starfleet/releases/download/builds-covert-1.0.6/hazmat-covert-1.0.6-kodi22.zip",
+     "size": 136263440,
+     "unpacked": 203233783,
+     "sha256": "05cfd01991ce4254ea27411fa38ea314ce70c43ff3c9fb1153c60b0ae9aa5dfa"
     }
    },
-   "news": "Kodi 22: the main menu could stop for good while its rows were still loading. That is fixed. Kodi 21 does not have this and stays on 1.0.4.",
+   "news": "Comes with Starfleet 2.3.762 (rows show at once), Starfleet Scrapers 1.3.188 and HazMat Wizard 2.1.3, which has a new scraper benchmark and stops The Red Wizard from deleting add-on updates while they go in. If Kodi already brought these updates you can skip this one.",
    "retired": {
     "addons": [
      "repository.gearheads2"
@@ -57,7 +57,7 @@
   {
    "id": "hazmat-zion",
    "name": "HazMat Zion",
-   "version": "1.0.0",
+   "version": "1.0.1",
    "date": "December 2026",
    "about": "A bright, simple look with ten sections, each with its own page of apps, rows and trailers.",
    "text": "Every section has its own page: the apps that have it, and rows from the app you highlight. Trailers play by themselves in the corner. HazMat Wizard is in the main menu and on every page.[CR][CR]Inside: Starfleet, Gratis Red, Gears, The Crew, POV, Umbrella, Red Light, Homelander, The Archives, The Chains, The Loop, Mad Titan, SportHD, WatchNixtoons2 and more.",
@@ -91,21 +91,21 @@
    ],
    "versions": {
     "21": {
-     "version": "1.0.0",
-     "url": "https://github.com/HazMat77/repository.starfleet/releases/download/builds-zion-1.0.0/hazmat-zion-1.0.0-kodi21.zip",
-     "size": 177091162,
-     "unpacked": 272784833,
-     "sha256": "bf5a13d6ca48ba48686a4c6c6f1325b33bb4eb2fbc8aaeb5a9ec0eb40012d08a"
+     "version": "1.0.1",
+     "url": "https://github.com/HazMat77/repository.starfleet/releases/download/builds-zion-1.0.1/hazmat-zion-1.0.1-kodi21.zip",
+     "size": 176564195,
+     "unpacked": 272826253,
+     "sha256": "7179158793b59d3515d2563467af2038e3d9abf35edfeed5639526714d6f4330"
     },
     "22": {
-     "version": "1.0.0",
-     "url": "https://github.com/HazMat77/repository.starfleet/releases/download/builds-zion-1.0.0/hazmat-zion-1.0.0-kodi22.zip",
-     "size": 177395358,
-     "unpacked": 273848073,
-     "sha256": "0558cd336280da6efa56add46bb7575492331542f1c63bb9a4df0c7730560c9b"
+     "version": "1.0.1",
+     "url": "https://github.com/HazMat77/repository.starfleet/releases/download/builds-zion-1.0.1/hazmat-zion-1.0.1-kodi22.zip",
+     "size": 176865966,
+     "unpacked": 273889481,
+     "sha256": "19f40ffcd1a3ddaecae4c31b71ad5f4fc3956e571262cc58687c5727c054d3d0"
     }
    },
-   "news": "The first version.",
+   "news": "Comes with Starfleet 2.3.762 (rows show at once), Starfleet Scrapers 1.3.188 and HazMat Wizard 2.1.3, which has a new scraper benchmark and stops The Red Wizard from deleting add-on updates while they go in. If Kodi already brought these updates you can skip this one.",
    "retired": {
     "addons": [],
     "sources": []
