@@ -4,13 +4,14 @@
   {
    "id": "hazmat-covert",
    "name": "HazMat Covert",
-   "version": "1.0.6",
+   "version": "1.0.7",
    "date": "December 2026",
    "about": "Movies, TV shows, sports, anime, kids, radio and 24/7 channels, each with its own page of apps, rows and trailers.",
    "text": "Every section has its own page: the apps that have it, and rows from the app you highlight. Trailers play by themselves in the corner. Favorites saved in any app come together in My List.[CR][CR]Inside: Starfleet, Gratis Red, Gears, The Crew, POV, Umbrella, Red Light, The Loop, Mad Titan, SportHD, LoopTV and Dailymotion.",
    "pictures": [
     "covert-movies.jpg",
     "covert-tvshows.jpg",
+    "covert-continue.jpg",
     "covert-mylist.jpg",
     "covert-sports.jpg",
     "covert-anime.jpg",
@@ -21,6 +22,7 @@
    "captions": [
     "Movies: trending, new, and a trailer by itself",
     "TV Shows: new episodes first",
+    "Continue Watching: every app in one place",
     "My List: favorites from every app",
     "Sports: leagues from every sports app",
     "Anime",
@@ -30,21 +32,21 @@
    ],
    "versions": {
     "21": {
-     "version": "1.0.6",
-     "url": "https://github.com/HazMat77/repository.starfleet/releases/download/builds-covert-1.0.6/hazmat-covert-1.0.6-kodi21.zip",
-     "size": 135967207,
-     "unpacked": 202490240,
-     "sha256": "cec816a4cad63d878aab48d36aefba3944dc827fbf73854197473bd7d5a4e43a"
+     "version": "1.0.7",
+     "url": "https://github.com/HazMat77/repository.starfleet/releases/download/builds-covert-1.0.7/hazmat-covert-1.0.7-kodi21.zip",
+     "size": 135967247,
+     "unpacked": 202492641,
+     "sha256": "476a262820b0a7336e6012ee289ae7b1550bac9217e7ad964157284e23062e41"
     },
     "22": {
-     "version": "1.0.6",
-     "url": "https://github.com/HazMat77/repository.starfleet/releases/download/builds-covert-1.0.6/hazmat-covert-1.0.6-kodi22.zip",
-     "size": 136263440,
-     "unpacked": 203233783,
-     "sha256": "05cfd01991ce4254ea27411fa38ea314ce70c43ff3c9fb1153c60b0ae9aa5dfa"
+     "version": "1.0.7",
+     "url": "https://github.com/HazMat77/repository.starfleet/releases/download/builds-covert-1.0.7/hazmat-covert-1.0.7-kodi22.zip",
+     "size": 136263479,
+     "unpacked": 203236184,
+     "sha256": "914b6ba166ce41d24a31435dd582fd408d1bd95c81751798c3f15faa24528bad"
     }
    },
-   "news": "Comes with Starfleet 2.3.762 (rows show at once), Starfleet Scrapers 1.3.188 and HazMat Wizard 2.1.3, which has a new scraper benchmark and stops The Red Wizard from deleting add-on updates while they go in. If Kodi already brought these updates you can skip this one.",
+   "news": "Coco Scrapers, which Umbrella uses, now also searches Comet and AIOStreams and finds about three times as many links. My List shows the favorites you saved in your apps, also before a tracker is paired.",
    "retired": {
     "addons": [
      "repository.gearheads2"
@@ -57,7 +59,7 @@
   {
    "id": "hazmat-zion",
    "name": "HazMat Zion",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "date": "December 2026",
    "about": "A bright, simple look with ten sections, each with its own page of apps, rows and trailers.",
    "text": "Every section has its own page: the apps that have it, and rows from the app you highlight. Trailers play by themselves in the corner. HazMat Wizard is in the main menu and on every page.[CR][CR]Inside: Starfleet, Gratis Red, Gears, The Crew, POV, Umbrella, Red Light, Homelander, The Archives, The Chains, The Loop, Mad Titan, SportHD, WatchNixtoons2 and more.",
@@ -91,21 +93,21 @@
    ],
    "versions": {
     "21": {
-     "version": "1.0.1",
-     "url": "https://github.com/HazMat77/repository.starfleet/releases/download/builds-zion-1.0.1/hazmat-zion-1.0.1-kodi21.zip",
-     "size": 176564195,
-     "unpacked": 272826253,
-     "sha256": "7179158793b59d3515d2563467af2038e3d9abf35edfeed5639526714d6f4330"
+     "version": "1.0.2",
+     "url": "https://github.com/HazMat77/repository.starfleet/releases/download/builds-zion-1.0.2/hazmat-zion-1.0.2-kodi21.zip",
+     "size": 176564280,
+     "unpacked": 272828591,
+     "sha256": "a2387f7d1a98a9a74e6d00332c3dc5af5cf975b4fda2d823fd291115aee739a6"
     },
     "22": {
-     "version": "1.0.1",
-     "url": "https://github.com/HazMat77/repository.starfleet/releases/download/builds-zion-1.0.1/hazmat-zion-1.0.1-kodi22.zip",
-     "size": 176865966,
-     "unpacked": 273889481,
-     "sha256": "19f40ffcd1a3ddaecae4c31b71ad5f4fc3956e571262cc58687c5727c054d3d0"
+     "version": "1.0.2",
+     "url": "https://github.com/HazMat77/repository.starfleet/releases/download/builds-zion-1.0.2/hazmat-zion-1.0.2-kodi22.zip",
+     "size": 176866050,
+     "unpacked": 273891819,
+     "sha256": "22d19d402f8454c849b9976881767368a5c607c2b8e36692848282cb1b56b09a"
     }
    },
-   "news": "Comes with Starfleet 2.3.762 (rows show at once), Starfleet Scrapers 1.3.188 and HazMat Wizard 2.1.3, which has a new scraper benchmark and stops The Red Wizard from deleting add-on updates while they go in. If Kodi already brought these updates you can skip this one.",
+   "news": "Coco Scrapers, which Umbrella uses, now also searches Comet and AIOStreams and finds about three times as many links. The rows on the main menu say Loading until they are ready; before, they showed the posters of the section you came from.",
    "retired": {
     "addons": [],
     "sources": []
