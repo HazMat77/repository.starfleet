@@ -1166,7 +1166,7 @@ v1.0.0 - First Starfleet release: build home menu sections and widgets into the 
         </assets>
     </extension>
 </addon>
-<addon id="plugin.program.starfleetmigrator" name="Starfleet Migrator" version="1.2.4" provider-name="HazMat">
+<addon id="plugin.program.starfleetmigrator" name="Starfleet Migrator" version="1.2.5" provider-name="HazMat">
   <requires>
     <import addon="xbmc.python" version="3.0.0"/>
   </requires>
@@ -1183,7 +1183,9 @@ v1.0.0 - First Starfleet release: build home menu sections and widgets into the 
     <description lang="en_GB">For builders. Install your build in Kodi 21 with any wizard, or keep the one of an older Kodi, then open this in Kodi 22 on the same device and pick the build. The skin, its menus and shortcuts, add-ons and settings are moved over and made ready for Kodi 22. Skins of Kodi 14 to 20 are changed so they work in Kodi 22 with the same look and pictures, and the menus of every version of Skin Shortcuts come along. Try it, then save it as a zip for your wizard. When you are finished it can delete the build from both Kodis, so you can start on the next one. It can also install Kodi 21 or 22 for you on a Windows PC, move only a skin or an add-on, repair a build, and delete the box ids of The Loop, Mad Titan and Torque Lite. Moving a build never changes the older Kodi.</description>
     <platform>all</platform>
     <license>GPL-2.0-or-later</license>
-    <news>v1.2.4 - When a build has been moved or repaired, the Migrator offers to save it as a zip right away: you choose the name and the folder. Before, the only button closed Kodi, and the zip was never asked about. Kodi closes after that to finish the move, and the page says so.
+    <news>v1.2.5 - Clean up keeps HazMat Wizard and Starfleet Build Maker in every Kodi. Before, it deleted them together with the build.
+
+v1.2.4 - When a build has been moved or repaired, the Migrator offers to save it as a zip right away: you choose the name and the folder. Before, the only button closed Kodi, and the zip was never asked about. Kodi closes after that to finish the move, and the page says so.
 
 v1.2.3 - Make a zip: one file without a date, common on Android boxes, or one that was in use stopped the whole zip. Not any more. It also makes zips of Kodi 21 builds now, also when you open the Migrator in Kodi 21. You choose the folder from a list: your desktop, downloads, a USB drive, or any other place, also a drive in your network. The ids of The Loop, Mad Titan and Torque Lite are not in the zip, and they are deleted in your Kodi too. The finished zip is checked.
 
