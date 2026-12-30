@@ -51,3 +51,4 @@ Copies of skins that Kodi 22 no longer has, moved over with Starfleet Migrator. 
 | reFocus 22 | `skin.refocus22` | Kodi 14 | Jeroen | Attribution-NonCommercial-ShareAlike 3.0 Unported | [9 pictures](skin.refocus22/) |
 | Nebula 22 | `skin.nebula22` | Kodi 15 | Tgx | Creative Commons Attribution-ShareAlike 3.0 Unported License | [10 pictures](skin.nebula22/) |
 | Arctic: Zephyr 22 | `skin.arctic.zephyr22` | Kodi 17 | jurialmunkey | Creative Commons Non Commercial 3.0 License | [10 pictures](skin.arctic.zephyr22/) |
+| Rapier 22 | `skin.rapier22` | Kodi 16 | Scarfa, Gade | Creative Commons Attribution-NonCommercial-ShareAlike 3.0 Unported | [11 pictures](skin.rapier22/) |
