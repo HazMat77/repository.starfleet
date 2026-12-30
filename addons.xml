@@ -922,7 +922,7 @@ v1.3.102 - Fixed: Usenet (NZB) results now show for Premiumize and TorBox users 
         </assets>
     </extension>
 </addon>
-  <addon id="script.skin.starfleetbuilder" name="Starfleet Build Maker" version="2.2.4" provider-name="HazMat">
+  <addon id="script.skin.starfleetbuilder" name="Starfleet Build Maker" version="2.2.5" provider-name="HazMat">
     <requires>
         <import addon="xbmc.python" version="3.0.0"/>
         <import addon="xbmc.addon" version="20.0.0"/>
@@ -950,7 +950,9 @@ The last step makes the build zip for Kodi 21, Kodi 22 or both, without sign-ins
             <icon>icon.png</icon>
             <fanart>fanart.jpg</fanart>
         </assets>
-        <news>v2.2.4 - Make the build zip: choose the folder from a list, your desktop, downloads, a USB drive, or any other place, also a drive in your network. The box ids of The Loop, Mad Titan and Torque Lite are not in the zip, and they are deleted in your Kodi too. Checking the files on Windows takes seconds instead of minutes. One file that cannot be read no longer stops the zip, and when something is wrong it says what.
+        <news>v2.2.5 - When your sections are in the skin, the Build Maker asks if you want to save the build as a zip. Before, it closed and you had to find step 6 yourself. The folder for the zip is asked for every time, with the last one on top. In a release candidate of Kodi 22 it took that Kodi for Kodi 21 and made a wrong extra zip: that is repaired.
+
+v2.2.4 - Make the build zip: choose the folder from a list, your desktop, downloads, a USB drive, or any other place, also a drive in your network. The box ids of The Loop, Mad Titan and Torque Lite are not in the zip, and they are deleted in your Kodi too. Checking the files on Windows takes seconds instead of minutes. One file that cannot be read no longer stops the zip, and when something is wrong it says what.
 
 v2.2.3 - On Kodi 21 the pages with your apps could be empty in a build zip, because the skin asked for the version of Skin Shortcuts, which is locked there. The question is answered in the zip now. Sports: every app has its own sections and pictures, and The Crew joins. Designs you made before get them once. Rows of other add-ons are kept on the device by Starfleet, so a page fills at once.
 
@@ -1156,7 +1158,7 @@ v1.0.0 - First Starfleet release: build home menu sections and widgets into the 
         </assets>
     </extension>
 </addon>
-<addon id="plugin.program.starfleetmigrator" name="Starfleet Migrator" version="1.2.3" provider-name="HazMat">
+<addon id="plugin.program.starfleetmigrator" name="Starfleet Migrator" version="1.2.4" provider-name="HazMat">
   <requires>
     <import addon="xbmc.python" version="3.0.0"/>
   </requires>
@@ -1173,7 +1175,9 @@ v1.0.0 - First Starfleet release: build home menu sections and widgets into the 
     <description lang="en_GB">For builders. Install your build in Kodi 21 with any wizard, or keep the one of an older Kodi, then open this in Kodi 22 on the same device and pick the build. The skin, its menus and shortcuts, add-ons and settings are moved over and made ready for Kodi 22. Skins of Kodi 14 to 20 are changed so they work in Kodi 22 with the same look and pictures, and the menus of every version of Skin Shortcuts come along. Try it, then save it as a zip for your wizard. When you are finished it can delete the build from both Kodis, so you can start on the next one. It can also install Kodi 21 or 22 for you on a Windows PC, move only a skin or an add-on, repair a build, and delete the box ids of The Loop, Mad Titan and Torque Lite. Moving a build never changes the older Kodi.</description>
     <platform>all</platform>
     <license>GPL-2.0-or-later</license>
-    <news>v1.2.3 - Make a zip: one file without a date, common on Android boxes, or one that was in use stopped the whole zip. Not any more. It also makes zips of Kodi 21 builds now, also when you open the Migrator in Kodi 21. You choose the folder from a list: your desktop, downloads, a USB drive, or any other place, also a drive in your network. The ids of The Loop, Mad Titan and Torque Lite are not in the zip, and they are deleted in your Kodi too. The finished zip is checked.
+    <news>v1.2.4 - When a build has been moved or repaired, the Migrator offers to save it as a zip right away: you choose the name and the folder. Before, the only button closed Kodi, and the zip was never asked about. Kodi closes after that to finish the move, and the page says so.
+
+v1.2.3 - Make a zip: one file without a date, common on Android boxes, or one that was in use stopped the whole zip. Not any more. It also makes zips of Kodi 21 builds now, also when you open the Migrator in Kodi 21. You choose the folder from a list: your desktop, downloads, a USB drive, or any other place, also a drive in your network. The ids of The Loop, Mad Titan and Torque Lite are not in the zip, and they are deleted in your Kodi too. The finished zip is checked.
 
 v1.2.2 - Some skins ask for the version of Skin Shortcuts to choose their menus. In the zip of a build that version is locked, which could leave pages empty. The question is answered in the zip now.
 
