@@ -4,14 +4,15 @@
   {
    "id": "hazmat-covert",
    "name": "HazMat Covert",
-   "version": "1.0.9",
+   "version": "1.1.0",
    "date": "December 2026",
-   "about": "Movies, TV shows, sports, anime, kids, radio and 24/7 channels, each with its own page of apps, rows and trailers.",
+   "about": "Movies, TV shows, sports, anime, kids, radio, a TV guide and 24/7 channels, each with its own page of apps, rows and trailers.",
    "text": "Every section has its own page: the apps that have it, and rows from the app you highlight. Trailers play by themselves in the corner. Favorites saved in any app come together in My List.[CR][CR]Inside: Starfleet, Gratis Red, Gears, The Crew, POV, Umbrella, Red Light, The Loop, Mad Titan, SportHD, LoopTV and Dailymotion.",
    "pictures": [
     "covert-movies.jpg",
     "covert-tvshows.jpg",
     "covert-continue.jpg",
+    "covert-guide.jpg",
     "covert-mylist.jpg",
     "covert-sports.jpg",
     "covert-anime.jpg",
@@ -23,6 +24,7 @@
     "Movies: trending, new, and a trailer by itself",
     "TV Shows: new episodes first",
     "Continue Watching: every app in one place",
+    "TV Guide: all your live TV in one guide",
     "My List: favorites from every app",
     "Sports: leagues from every sports app",
     "Anime",
@@ -32,21 +34,21 @@
    ],
    "versions": {
     "21": {
-     "version": "1.0.9",
-     "url": "https://github.com/HazMat77/repository.starfleet/releases/download/builds-covert-1.0.9/hazmat-covert-1.0.9-kodi21.zip",
-     "size": 138132130,
-     "unpacked": 219316240,
-     "sha256": "8162abcddab1e33142878490f2fd3c2e8620383cf480801a83aaaa3d2107d74f"
+     "version": "1.1.0",
+     "url": "https://github.com/HazMat77/repository.starfleet/releases/download/builds-covert-1.1.0/hazmat-covert-1.1.0-kodi21.zip",
+     "size": 144508911,
+     "unpacked": 232434893,
+     "sha256": "b0532b455c0432be5a2c8b0a9f3ef1eb91ca415a42b0d39480156697334fb5ff"
     },
     "22": {
-     "version": "1.0.9",
-     "url": "https://github.com/HazMat77/repository.starfleet/releases/download/builds-covert-1.0.9/hazmat-covert-1.0.9-kodi22.zip",
-     "size": 138428737,
-     "unpacked": 220031878,
-     "sha256": "93a0a23de3075ddca1d08cfe414b573e60a45f161b2192386dd754d17d081766"
+     "version": "1.1.0",
+     "url": "https://github.com/HazMat77/repository.starfleet/releases/download/builds-covert-1.1.0/hazmat-covert-1.1.0-kodi22.zip",
+     "size": 144805505,
+     "unpacked": 233150154,
+     "sha256": "663529c483262b9a82776dd824164f7493c6b2dfa9ba8986f714c63794c4e7ea"
     }
    },
-   "news": "Home rows show at once. Every sports app shows its own sections, The Crew too. Gears searches with Gears Scrapers. The app pages that stayed empty on Kodi 21 are back. New: Pluto TV UK, live cameras and more TV guide. HazMat Wizard 2.1.5 asks for add-on updates at every start.",
+   "news": "New: TV Guide in the main menu. HazMat PVR puts the live channels of your add-ons, M3U, Xtream Codes and Stalker in one fast guide, every channel once. Nothing is linked in advance: choose your own provider below it. Newest Red Light, Umbrella and scrapers inside.",
    "retired": {
     "addons": [
      "repository.gearheads2"
@@ -59,7 +61,7 @@
   {
    "id": "hazmat-zion",
    "name": "HazMat Zion",
-   "version": "1.0.4",
+   "version": "1.0.5",
    "date": "December 2026",
    "about": "A bright, simple look with ten sections, each with its own page of apps, rows and trailers.",
    "text": "Every section has its own page: the apps that have it, and rows from the app you highlight. Trailers play by themselves in the corner. HazMat Wizard is in the main menu and on every page.[CR][CR]Inside: Starfleet, Gratis Red, Gears, The Crew, POV, Umbrella, Red Light, Homelander, The Archives, The Chains, The Loop, Mad Titan, SportHD, WatchNixtoons2 and more.",
@@ -93,21 +95,21 @@
    ],
    "versions": {
     "21": {
-     "version": "1.0.4",
-     "url": "https://github.com/HazMat77/repository.starfleet/releases/download/builds-zion-1.0.4/hazmat-zion-1.0.4-kodi21.zip",
-     "size": 180487265,
-     "unpacked": 300597637,
-     "sha256": "44bab070e28b64901518895ccbdf87be8276a7e9f1ccf3c5bba6e724e56b57d9"
+     "version": "1.0.5",
+     "url": "https://github.com/HazMat77/repository.starfleet/releases/download/builds-zion-1.0.5/hazmat-zion-1.0.5-kodi21.zip",
+     "size": 187840251,
+     "unpacked": 314147014,
+     "sha256": "460faac25eb6d2734201c1f4b7de7d6b7e19a2f76d8e882450982f81ab7117bc"
     },
     "22": {
-     "version": "1.0.4",
-     "url": "https://github.com/HazMat77/repository.starfleet/releases/download/builds-zion-1.0.4/hazmat-zion-1.0.4-kodi22.zip",
-     "size": 180788099,
-     "unpacked": 301659082,
-     "sha256": "214ed6cc84f62d1994db30f57298281ca7f1842ec31b7f5469685bf6f16f0f64"
+     "version": "1.0.5",
+     "url": "https://github.com/HazMat77/repository.starfleet/releases/download/builds-zion-1.0.5/hazmat-zion-1.0.5-kodi22.zip",
+     "size": 188141142,
+     "unpacked": 315208683,
+     "sha256": "f7b9e30dc5edac57bec652a93488592ece81b6c999c874510ed7687796c7c567"
     }
    },
-   "news": "Home rows show at once. Every sports app shows its own sections, The Crew too. Gears searches with Gears Scrapers. The app pages that stayed empty on Kodi 21 are back. New: Pluto TV UK, live cameras and more TV guide. HazMat Wizard 2.1.5 asks for add-on updates at every start.",
+   "news": "New: TV Guide in the main menu. HazMat PVR puts the live channels of your add-ons, M3U, Xtream Codes and Stalker in one fast guide, every channel once. Nothing is linked in advance: choose your own provider below it. Newest Red Light, Umbrella and scrapers inside.",
    "retired": {
     "addons": [],
     "sources": []
