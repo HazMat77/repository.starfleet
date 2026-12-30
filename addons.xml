@@ -532,7 +532,7 @@ v1.4.25 - New: when Use debrid is switched off in Starfleet, paired debrid accou
 </addon>
 <addon id="script.module.starfleetscrapers"
        name="Starfleet Scrapers"
-       version="1.3.191"
+       version="1.3.192"
        provider-name="HazMat">
   <requires>
     <import addon="xbmc.python" version="3.0.0"/>
@@ -552,7 +552,9 @@ v1.4.25 - New: when Use debrid is switched off in Starfleet, paired debrid accou
     <assets><icon>icon.png</icon></assets>
     <assets><fanart>fanart.jpg</fanart></assets>
     <license>GPL-3.0-or-later</license>
-    <news>v1.3.191 - Links of a game are handed over as each site answers instead of all at the end. A stream is checked before it is played.
+    <news>v1.3.192 - TV guide: many more channels get their programmes, above all sports: Sky Sports, TNT Sports, beIN Sports, SuperSport and Fox Sports Australia, which the guides list under short names of their own. Sky Sports News no longer shows the programmes of Sky News, and a channel whose plain entry is empty uses its HD entry.
+
+v1.3.191 - Links of a game are handed over as each site answers instead of all at the end. A stream is checked before it is played.
 
 v1.3.190 - Channel lists are read in a fraction of the time on TV boxes. The commercial breaks of live channels are counted right, so the player no longer closes Kodi.
 
