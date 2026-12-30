@@ -902,7 +902,7 @@ v1.3.102 - Fixed: Usenet (NZB) results now show for Premiumize and TorBox users 
         </assets>
     </extension>
 </addon>
-  <addon id="script.skin.starfleetbuilder" name="Starfleet Skin Builder" version="2.1.1" provider-name="HazMat">
+  <addon id="script.skin.starfleetbuilder" name="Starfleet Build Maker" version="2.2.0" provider-name="HazMat">
     <requires>
         <import addon="xbmc.python" version="3.0.0"/>
         <import addon="xbmc.addon" version="20.0.0"/>
@@ -930,7 +930,9 @@ The last step makes the build zip for Kodi 21, Kodi 22 or both, without sign-ins
             <icon>icon.png</icon>
             <fanart>fanart.jpg</fanart>
         </assets>
-        <news>v2.1.1 - The rows with leagues and replays load faster on the Home screen.
+        <news>v2.2.0 - New name: Starfleet Skin Builder is now Starfleet Build Maker. Your skins, sections and builds stay as they are.
+
+v2.1.1 - The rows with leagues and replays load faster on the Home screen.
 
 v2.1.0 - Do it all for me: one button gives every app its best scrapers, makes all sections and puts them into the menu.
 - New step for the scrapers: see and choose what Umbrella, Red Light, POV, The Archives and The Chains search with, and let Gears use the debrid accounts of Starfleet Resolver.
