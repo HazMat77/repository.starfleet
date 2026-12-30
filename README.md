@@ -41,3 +41,11 @@ Kodi repository hosting `plugin.video.starfleet`.
 | skin.hazmatvice (HazMat Vice skin, Kodi 21 and 22) |
 | skin.hazmatbridge (HazMat Bridge skin, Kodi 21 and 22) |
 | repository.starfleet |
+
+## Old skins, now for Kodi 22
+
+Copies of skins that Kodi 22 no longer has, moved over with Starfleet Migrator. All credit goes to their makers; each keeps its own licence.
+
+| Skin | Add-on | Made for | By | Licence | |
+|---|---|---|---|---|---|
+| reFocus 22 | `skin.refocus22` | Kodi 14 | Jeroen | Attribution-NonCommercial-ShareAlike 3.0 Unported | [9 pictures](skin.refocus22/) |
