@@ -54,3 +54,4 @@ Copies of skins that Kodi 22 no longer has, moved over with Starfleet Migrator. 
 | Madnox 22 | `skin.madnox22` | Kodi 18 | Mr. V | CC BY-SA 4.0, GNU GENERAL PUBLIC LICENSE Version 2.0 | [9 pictures](skin.madnox22/) |
 | EllipsisUI 22 | `skin.ellipsisui22` | Kodi 19 | TeamUI | Creative Commons Attribution-ShareAlike 3.0 Unported License | [10 pictures](skin.ellipsisui22/) |
 | Arctic: Zephyr 22 | `skin.arctic.zephyr22` | Kodi 17 | jurialmunkey | Creative Commons Non Commercial 3.0 License | [10 pictures](skin.arctic.zephyr22/) |
+| Bello 9 22 | `skin.bello.9.22` | Kodi 20 | Nessus | Creative Commons Attribution-NonCommercial-Share Alike 4.0 International License | [10 pictures](skin.bello.9.22/) |
