@@ -49,3 +49,4 @@ Copies of skins that Kodi 22 no longer has, moved over with Starfleet Migrator. 
 | Skin | Add-on | Made for | By | Licence | |
 |---|---|---|---|---|---|
 | reFocus 22 | `skin.refocus22` | Kodi 14 | Jeroen | Attribution-NonCommercial-ShareAlike 3.0 Unported | [9 pictures](skin.refocus22/) |
+| Nebula 22 | `skin.nebula22` | Kodi 15 | Tgx | Creative Commons Attribution-ShareAlike 3.0 Unported License | [10 pictures](skin.nebula22/) |
