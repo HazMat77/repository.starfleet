@@ -1470,4 +1470,29 @@ v1.0.0 - First version.</news>
     <source>https://github.com/gade01/Rapier</source>
   </extension>
 </addon>
+<addon id="skin.madnox22" version="20.11.23" name="Madnox 22" provider-name="Mr. V">
+    <requires>
+        <import addon="xbmc.gui" version="5.17.0"/>
+        <import addon="script.skinshortcuts.classic" version="1.0.17"/>
+        <import addon="script.skin.helper.colorpicker" version="1.0.13"/>
+        <import addon="script.image.resource.select" version="2.0.4"/>
+    </requires>
+    <extension point="xbmc.gui.skin" debugging="false">
+        <res width="1920" height="1080" aspect="16:9" default="true" folder="16x9" />
+    </extension>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="en_GB">A feature rich and fully customisable skin</summary>
+		<description lang="en_GB">Made for Kodi 18, now for Kodi 22. All credit for this skin goes to its makers. Madnox stands for eye candy and customisation. There are many different views and options to present your media in the way you want it. All views are fully customisable. You can change the look with different styles, themes and options.</description>
+        <disclaimer lang="en_GB">Madnox is the successor to Aeon Madnox by Mike_Doc, schimi2k and MeowMoo. It is a skin based on the design of Aeon by djh_ and Aeon Nox 4 by BigNoid and phil65. All credits to the makers of these skins and mods.</disclaimer>
+        <platform>all</platform>
+        <license>CC BY-SA 4.0, GNU GENERAL PUBLIC LICENSE Version 2.0</license>
+        <forum></forum>
+        <source>https://github.com/mistervee/skin.madnox</source>
+        <website>https://github.com/mistervee/skin.madnox</website>
+        <assets>
+            <icon>resources/icon.png</icon>
+            <fanart>resources/fanart.jpg</fanart>
+        <screenshot>resources/screenshots/madnox 1.jpg</screenshot><screenshot>resources/screenshots/madnox 2.jpg</screenshot><screenshot>resources/screenshots/madnox 3.jpg</screenshot><screenshot>resources/screenshots/madnox 4.jpg</screenshot><screenshot>resources/screenshots/madnox 5.jpg</screenshot><screenshot>resources/screenshots/madnox 6.jpg</screenshot><screenshot>resources/screenshots/madnox 7.jpg</screenshot><screenshot>resources/screenshots/madnox 8.jpg</screenshot><screenshot>resources/screenshots/madnox 9.jpg</screenshot></assets>
+    </extension>
+</addon>
 </addons>
