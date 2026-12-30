@@ -902,7 +902,7 @@ v1.3.102 - Fixed: Usenet (NZB) results now show for Premiumize and TorBox users 
         </assets>
     </extension>
 </addon>
-  <addon id="script.skin.starfleetbuilder" name="Starfleet Build Maker" version="2.2.0" provider-name="HazMat">
+  <addon id="script.skin.starfleetbuilder" name="Starfleet Build Maker" version="2.2.1" provider-name="HazMat">
     <requires>
         <import addon="xbmc.python" version="3.0.0"/>
         <import addon="xbmc.addon" version="20.0.0"/>
@@ -930,7 +930,9 @@ The last step makes the build zip for Kodi 21, Kodi 22 or both, without sign-ins
             <icon>icon.png</icon>
             <fanart>fanart.jpg</fanart>
         </assets>
-        <news>v2.2.0 - New name: Starfleet Skin Builder is now Starfleet Build Maker. Your skins, sections and builds stay as they are.
+        <news>v2.2.1 - Skin Shortcuts is locked in the zip of your build: it gets version 999.99.9, so an update can never change the menus of the build. The Kodi you make the build in keeps the normal version.
+
+v2.2.0 - New name: Starfleet Skin Builder is now Starfleet Build Maker. Your skins, sections and builds stay as they are.
 
 v2.1.1 - The rows with leagues and replays load faster on the Home screen.
 
@@ -1128,7 +1130,7 @@ v1.0.0 - First Starfleet release: build home menu sections and widgets into the 
         </assets>
     </extension>
 </addon>
-<addon id="plugin.program.starfleetmigrator" name="Starfleet Migrator" version="1.1.6" provider-name="HazMat">
+<addon id="plugin.program.starfleetmigrator" name="Starfleet Migrator" version="1.2.0" provider-name="HazMat">
   <requires>
     <import addon="xbmc.python" version="3.0.0"/>
   </requires>
@@ -1141,11 +1143,17 @@ v1.0.0 - First Starfleet release: build home menu sections and widgets into the 
       <icon>icon.png</icon>
       <fanart>fanart.jpg</fanart>
     </assets>
-    <summary lang="en_GB">Moves a Kodi 21 build to Kodi 22 with its menus intact</summary>
-    <description lang="en_GB">For builders. Install your build in Kodi 21 with any wizard, then open this in Kodi 22 on the same device and pick the build. The skin, its menus and shortcuts, add-ons and settings are moved over and made ready for Kodi 22. Try it, then save it as a zip for your wizard. When you are finished it can delete the build from both Kodis, so you can start on the next one. Its tools install Kodi 21 or 22 for you on a Windows PC, zip a Kodi 22 build, move only a skin or an add-on, and delete the box ids of The Loop, Mad Titan and Torque Lite. Moving a build never changes your Kodi 21.</description>
+    <summary lang="en_GB">Moves a build of Kodi 14 to 21 to Kodi 22 with its menus intact</summary>
+    <description lang="en_GB">For builders. Install your build in Kodi 21 with any wizard, or keep the one of an older Kodi, then open this in Kodi 22 on the same device and pick the build. The skin, its menus and shortcuts, add-ons and settings are moved over and made ready for Kodi 22. Skins of Kodi 14 to 20 are changed so they work in Kodi 22 with the same look and pictures, and the menus of every version of Skin Shortcuts come along. Try it, then save it as a zip for your wizard. When you are finished it can delete the build from both Kodis, so you can start on the next one. It can also install Kodi 21 or 22 for you on a Windows PC, move only a skin or an add-on, repair a build, and delete the box ids of The Loop, Mad Titan and Torque Lite. Moving a build never changes the older Kodi.</description>
     <platform>all</platform>
     <license>GPL-2.0-or-later</license>
-    <news>v1.1.6 - Kodi 22 could stop for good when you went through the main menu while its rows were still loading. The skin is made ready for that now. A build that is already in Kodi 22: select Repair the build in this Kodi.
+    <news>v1.2.0 - Builds and skins of Kodi 14, 15, 16, 17, 18, 19 and 20 can be moved too. The skin is made ready for Kodi 22 and keeps its look, pictures, menus and shortcuts. Add-ons that are too old for Kodi 22 are replaced by their newer version when there is one.
+New look: everything is in sections on the left, like in HazMat Wizard and Starfleet Build Maker.
+Skin Shortcuts is locked in the zip of your build, so an update can never change its menus.
+
+v1.1.7 - Skins that bring a menu for both Kodi 21 and Kodi 22 showed the standard menu of the skin after the move instead of the menu of your build. Your own menu comes along now. If that happened to your build, move it again.
+
+v1.1.6 - Kodi 22 could stop for good when you went through the main menu while its rows were still loading. The skin is made ready for that now. A build that is already in Kodi 22: select Repair the build in this Kodi.
 
 v1.1.5 - Moving a build is quicker: checking the add-ons for Kodi 22 takes about half the time.
 
