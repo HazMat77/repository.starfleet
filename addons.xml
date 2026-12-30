@@ -534,7 +534,7 @@ v1.4.25 - New: when Use debrid is switched off in Starfleet, paired debrid accou
 </addon>
 <addon id="script.module.starfleetscrapers"
        name="Starfleet Scrapers"
-       version="1.3.193"
+       version="1.3.194"
        provider-name="HazMat">
   <requires>
     <import addon="xbmc.python" version="3.0.0"/>
@@ -554,7 +554,9 @@ v1.4.25 - New: when Use debrid is switched off in Starfleet, paired debrid accou
     <assets><icon>icon.png</icon></assets>
     <assets><fanart>fanart.jpg</fanart></assets>
     <license>GPL-3.0-or-later</license>
-    <news>v1.3.193 - The TV guide loads in seconds: a ready-made guide for our channels, one small file per country, is made four times a day and is used first. The full guides are read as before when it cannot be had. More channels have programmes, and Sportsnet West no longer shows those of Sportsnet East.
+    <news>v1.3.194 - Adult &gt; Scenes: 42 more sites, each with its newest videos and most with search and categories. Pictures show on sites that load them late.
+
+v1.3.193 - The TV guide loads in seconds: a ready-made guide for our channels, one small file per country, is made four times a day and is used first. The full guides are read as before when it cannot be had. More channels have programmes, and Sportsnet West no longer shows those of Sportsnet East.
 
 v1.3.192 - TV guide: many more channels get their programmes, above all sports: Sky Sports, TNT Sports, beIN Sports, SuperSport and Fox Sports Australia, which the guides list under short names of their own. Sky Sports News no longer shows the programmes of Sky News, and a channel whose plain entry is empty uses its HD entry.
 
