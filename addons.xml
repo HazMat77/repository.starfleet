@@ -910,7 +910,7 @@ v1.3.102 - Fixed: Usenet (NZB) results now show for Premiumize and TorBox users 
         </assets>
     </extension>
 </addon>
-  <addon id="plugin.program.hazmatwizard" name="HazMat Wizard" version="2.2.0" provider-name="HazMat77">
+  <addon id="plugin.program.hazmatwizard" name="HazMat Wizard" version="2.2.1" provider-name="HazMat77">
     <requires>
         <import addon="xbmc.python" version="3.0.0"/>
     </requires>
@@ -923,7 +923,9 @@ v1.3.102 - Fixed: Usenet (NZB) results now show for Premiumize and TorBox users 
         <description lang="en_GB">HazMat Wizard installs complete builds for Kodi 21 and Kodi 22, HazMat skins and the Starfleet plugin. Its maintenance tools clean Kodi by themselves every time it starts, optimize the settings for your device, test the connection, check your sign-ins and share them with every app, update all add-ons at once, explain Kodi's log in plain words, show which add-on slows down the start, back up by themselves every week, and more.</description>
         <platform>all</platform>
         <license>CC-BY-SA-4.0</license>
-        <news>v2.2.0 - For the HazMat builds that are already installed, put in when Kodi starts: Gratis Red opens its TV shows and its movies instead of its list of trackers; a row can only be opened when it shows what belongs to the highlighted add-on; a page that is loading no longer shows the page of the add-on you were in before; and the rows of the home screen show much sooner.
+        <news>v2.2.1 - The fixes of 2.2.0 for every HazMat skin, not only the ones in the builds: Atlantic, Flyer, Holiday, Rows, Shuttle and Voyager also open a row by a click, and now only when it shows what belongs to the highlighted section.
+
+v2.2.0 - For the HazMat builds that are already installed, put in when Kodi starts: Gratis Red opens its TV shows and its movies instead of its list of trackers; a row can only be opened when it shows what belongs to the highlighted add-on; a page that is loading no longer shows the page of the add-on you were in before; and the rows of the home screen show much sooner.
 
 v2.1.9 - Kodi 21: the home menu is put together once per start there too, not every time the home screen opens.
 
