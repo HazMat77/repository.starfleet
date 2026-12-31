@@ -28,7 +28,7 @@
   </addon>
   <addon id="plugin.video.starfleet"
        name="Starfleet"
-       version="2.3.767"
+       version="2.3.768"
        provider-name="HazMat">
 
   <requires>
@@ -62,7 +62,9 @@
     <forum/>
     <website/>
     <source/>
-    <news>v2.3.767 - HazMat PVR gets the ready-made TV guide first, so the programmes are there in seconds; the full guides follow.
+    <news>v2.3.768 - Much faster: menus, sports pages and channel lists open at once the second time and are kept fresh in the background, and the add-on itself starts about three times quicker. TVA from TVA+ is at the top of the channel list. In the HazMat skins the running service now looks after My List and Continue Watching, so opening the home screen no longer starts a script.
+
+v2.3.767 - HazMat PVR gets the ready-made TV guide first, so the programmes are there in seconds; the full guides follow.
 
 v2.3.766 - Sports: the list of streams opens with the first links and fills while it is open, Strikeout links play again, and a link that gives no picture is passed over before the player opens, so the screen no longer flickers. Back stops a live channel or a game (Settings, General). Picking a link ends the search behind it, for films and shows too, and servers with a dead address no longer cost seconds: streams start much sooner. After an update the add-on makes itself ready in the background.
 
@@ -534,7 +536,7 @@ v1.4.25 - New: when Use debrid is switched off in Starfleet, paired debrid accou
 </addon>
 <addon id="script.module.starfleetscrapers"
        name="Starfleet Scrapers"
-       version="1.3.194"
+       version="1.3.195"
        provider-name="HazMat">
   <requires>
     <import addon="xbmc.python" version="3.0.0"/>
@@ -554,7 +556,9 @@ v1.4.25 - New: when Use debrid is switched off in Starfleet, paired debrid accou
     <assets><icon>icon.png</icon></assets>
     <assets><fanart>fanart.jpg</fanart></assets>
     <license>GPL-3.0-or-later</license>
-    <news>v1.3.194 - Adult &gt; Scenes: 42 more sites, each with its newest videos and most with search and categories. Pictures show on sites that load them late.
+    <news>v1.3.195 - Live channels: every player's address is looked at before it is handed to Kodi, so a channel that is off the air says so and one that is on plays from the first player that has it. TVA is always in All Channels.
+
+v1.3.194 - Adult &gt; Scenes: 42 more sites, each with its newest videos and most with search and categories. Pictures show on sites that load them late.
 
 v1.3.193 - The TV guide loads in seconds: a ready-made guide for our channels, one small file per country, is made four times a day and is used first. The full guides are read as before when it cannot be had. More channels have programmes, and Sportsnet West no longer shows those of Sportsnet East.
 
@@ -897,7 +901,7 @@ v1.3.102 - Fixed: Usenet (NZB) results now show for Premiumize and TorBox users 
         </assets>
     </extension>
 </addon>
-  <addon id="plugin.program.hazmatwizard" name="HazMat Wizard" version="2.1.6" provider-name="HazMat77">
+  <addon id="plugin.program.hazmatwizard" name="HazMat Wizard" version="2.1.7" provider-name="HazMat77">
     <requires>
         <import addon="xbmc.python" version="3.0.0"/>
     </requires>
@@ -910,7 +914,9 @@ v1.3.102 - Fixed: Usenet (NZB) results now show for Premiumize and TorBox users 
         <description lang="en_GB">HazMat Wizard installs complete builds for Kodi 21 and Kodi 22, HazMat skins and the Starfleet plugin. Its maintenance tools clean Kodi by themselves every time it starts, optimize the settings for your device, test the connection, check your sign-ins and share them with every app, update all add-ons at once, explain Kodi's log in plain words, show which add-on slows down the start, back up by themselves every week, and more.</description>
         <platform>all</platform>
         <license>CC-BY-SA-4.0</license>
-        <news>v2.1.6 - The player of the HazMat Covert build has a stop button.
+        <news>v2.1.7 - HazMat Covert and HazMat Zion answer at once: the wizard makes the skin quicker at the next start of Kodi, also in a build that is already installed. Text that scrolled by itself kept a TV box drawing the whole screen all the time, windows faded out before the next one opened, and the home screen started two scripts each time. Converted Kodi 22 builds: the helper of the older add-ons loads only what is needed, so every one of those add-ons opens sooner. POV gets its links from Starfleet Scrapers without waiting for the slowest sources. The automatic clean runs once a day, not at every start.
+
+v2.1.6 - The player of the HazMat Covert build has a stop button.
 
 2.1.5 - Gears found nothing in the builds, because no scraper module was chosen in it: the wizard now chooses Gears Scrapers there (and Classy Scrapers in Red Light) when none is chosen. Add-on updates: every repository is asked at every start and every four hours after that, so a new version goes in within a minute or two and does not wait for the day Kodi looks by itself. Not while something plays, and not when you have switched updates off in Kodi.
 
