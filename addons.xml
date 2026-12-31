@@ -924,7 +924,7 @@ v1.3.102 - Fixed: Usenet (NZB) results now show for Premiumize and TorBox users 
         </assets>
     </extension>
 </addon>
-  <addon id="plugin.program.hazmatwizard" name="HazMat Wizard" version="2.2.6" provider-name="HazMat77">
+  <addon id="plugin.program.hazmatwizard" name="HazMat Wizard" version="2.2.7" provider-name="HazMat77">
     <requires>
         <import addon="xbmc.python" version="3.0.0"/>
     </requires>
@@ -937,7 +937,9 @@ v1.3.102 - Fixed: Usenet (NZB) results now show for Premiumize and TorBox users 
         <description lang="en_GB">HazMat Wizard installs complete builds for Kodi 21 and Kodi 22, HazMat skins and the Starfleet plugin. Its maintenance tools clean Kodi by themselves every time it starts, optimize the settings for your device, test the connection, check your sign-ins and share them with every app, update all add-ons at once, explain Kodi's log in plain words, show which add-on slows down the start, back up by themselves every week, and more.</description>
         <platform>all</platform>
         <license>CC-BY-SA-4.0</license>
-        <news>v2.2.6 - Kodi crashed now and then when a video was stopped on the home screen: with the HazMat skins every row was read again at that moment, so up to six add-ons started at once. The rows now stay as they are, also when a video starts. Add-on updates come in again after a build was installed: they stayed switched off when Kodi was closed with the Exit button of the build.
+        <news>v2.2.7 - Fixed: after installing HazMat Covert, Starfleet and other add-ons of the build no longer updated by themselves. The wizard repairs that at the next start, and updates come in sooner. The fix for the crash after Stop now covers every kind of row, in both builds.
+
+v2.2.6 - Kodi crashed now and then when a video was stopped on the home screen: with the HazMat skins every row was read again at that moment, so up to six add-ons started at once. The rows now stay as they are, also when a video starts. Add-on updates come in again after a build was installed: they stayed switched off when Kodi was closed with the Exit button of the build.
 
 v2.2.5 - Sections open sooner after Kodi starts: asking for updates, the automatic clean-up and the automatic backup now wait until nobody has used Kodi for a minute. They used to run in the first two minutes, just when the first lists were opened. The home screen of the HazMat skins starts one script less.
 
@@ -977,7 +979,7 @@ v2.1.6 - The player of the HazMat Covert build has a stop button.
         </assets>
     </extension>
 </addon>
-  <addon id="script.skin.starfleetbuilder" name="Starfleet Build Maker" version="2.2.7" provider-name="HazMat">
+  <addon id="script.skin.starfleetbuilder" name="Starfleet Build Maker" version="2.2.8" provider-name="HazMat">
     <requires>
         <import addon="xbmc.python" version="3.0.0"/>
         <import addon="xbmc.addon" version="20.0.0"/>
@@ -1005,7 +1007,9 @@ The last step makes the build zip for Kodi 21, Kodi 22 or both, without sign-ins
             <icon>icon.png</icon>
             <fanart>fanart.jpg</fanart>
         </assets>
-        <news>v2.2.7 - A build you make gets the row fix too: a row of posters can only be opened when it shows what belongs to the highlighted section.
+        <news>v2.2.8 - Every add-on of a build knows the repository it gets its updates from, also when it was put in by hand.
+
+v2.2.7 - A build you make gets the row fix too: a row of posters can only be opened when it shows what belongs to the highlighted section.
 
 v2.2.6 - Rows of your build show much sooner: they are handed over by a small add-on that stays loaded. Gratis Red opens its TV shows and its movies instead of its list of trackers.
 
