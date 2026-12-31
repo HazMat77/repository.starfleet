@@ -28,7 +28,7 @@
   </addon>
   <addon id="plugin.video.starfleet"
        name="Starfleet"
-       version="2.3.777"
+       version="2.3.778"
        provider-name="HazMat">
 
   <requires>
@@ -63,7 +63,9 @@
     <forum/>
     <website/>
     <source/>
-    <news>v2.3.777 - New: Games. Your own games from a USB stick or network folder, sorted by console, with emulators for more than 70 consoles and computers that Kodi installs when you need them (most are 1 to 17 MB), 60 free games, and controller mapping. Games took the place of Fireplace on the Home screen: Fireplace is in the Radio menu now.
+    <news>v2.3.778 - My Channels are ready for the guide of HazMat PVR within seconds, also right after an update or a new build.
+
+v2.3.777 - New: Games. Your own games from a USB stick or network folder, sorted by console, with emulators for more than 70 consoles and computers that Kodi installs when you need them (most are 1 to 17 MB), 60 free games, and controller mapping. Games took the place of Fireplace on the Home screen: Fireplace is in the Radio menu now.
 
 v2.3.776 - My Channels: a channel made while the schedules are being renewed keeps its own schedule.
 
@@ -1742,7 +1744,7 @@ v1.0.0 - First version.</news>
     <disclaimer lang="zh_CN">不支持使用鼠标、游戏和触摸屏。安装此皮肤表示您同意，未经我事先同意，您不得以任何方式将其用于商业目的。我与任何可用的 Kodi 发行版都没有关联，我不会对列入黑名单、被禁止或非法的第三方插件提供任何支持。</disclaimer>
   </extension>
 </addon>
-<addon id="hazmat.pvr" name="HazMat PVR" version="1.0.6" provider-name="HazMat">
+<addon id="hazmat.pvr" name="HazMat PVR" version="1.0.7" provider-name="HazMat">
 	<requires>
 		<import addon="xbmc.python" version="3.0.1"/>
 	</requires>
@@ -1755,7 +1757,9 @@ v1.0.0 - First version.</news>
 		<description lang="en_GB">A TV guide for up to five providers: M3U, Xtream Codes, Stalker, or the live channels of the add-ons in this Kodi. A channel that several of them have is in the guide once, and you choose where it plays from. The picture stays in the corner while you look around.</description>
 		<platform>all</platform>
 		<license>GPL-2.0-or-later</license>
-		<news>v1.0.6 - My Channels of Starfleet are in the guide, and the picture stays full screen when their next title begins. When one add-on has new channels only that one is read again.
+		<news>v1.0.7 - My Channels from Starfleet show up at the top of the guide as soon as it opens. Loop TV, and the menus of The Loop that no longer work, are left alone: no more error message and sound while add-ons are read.
+
+v1.0.6 - My Channels of Starfleet are in the guide, and the picture stays full screen when their next title begins. When one add-on has new channels only that one is read again.
 
 v1.0.5 - Reads the live TV of every add-on in your Kodi. Before, the first start left only Starfleet switched on. Existing setups correct themselves the next time the guide is opened; add-ons you picked by hand stay as you picked them.
 
