@@ -28,7 +28,7 @@
   </addon>
   <addon id="plugin.video.starfleet"
        name="Starfleet"
-       version="2.3.770"
+       version="2.3.771"
        provider-name="HazMat">
 
   <requires>
@@ -38,9 +38,10 @@
     <import addon="inputstream.adaptive" version="2.6.0" optional="true"/>
     <import addon="script.module.inputstreamhelper" version="0.5.9" optional="true"/>
     <import addon="hazmat.pvr" version="1.0.0" optional="true"/>
+    <import addon="plugin.program.starfleetrows" version="1.0.0"/>
     <import addon="script.module.starfleetresolve" version="1.4.60"/>
     <import addon="plugin.program.starfleetresolver" version="1.0.3"/>
-    <import addon="script.module.starfleetscrapers" version="1.3.191"/>
+    <import addon="script.module.starfleetscrapers" version="1.3.196"/>
     <import addon="script.module.resolveurl" version="5.1.206"/>
   </requires>
 
@@ -62,7 +63,9 @@
     <forum/>
     <website/>
     <source/>
-    <news>v2.3.770 - Fixed: with the quicker start of 2.3.768 a page that loads several things at once could stay empty or keep loading.
+    <news>v2.3.771 - Fixed: Starfleet could open by itself about half a minute after Kodi started, and going back from one of its sections could close Kodi. Rows of the home screen show much sooner: they are handed over by a small add-on that stays loaded (it comes in by itself), their hold-OK menus are no longer read each time, and their pictures are loaded in the size they are shown in. Everything Starfleet does in the background now waits until nobody has touched the remote for a while, so other add-ons open their pages at full speed.
+
+v2.3.770 - Fixed: with the quicker start of 2.3.768 a page that loads several things at once could stay empty or keep loading.
 
 v2.3.769 - Fixed: the quicker start of 2.3.768 could make a part of the add-on fail to load once in a while.
 
@@ -540,7 +543,7 @@ v1.4.25 - New: when Use debrid is switched off in Starfleet, paired debrid accou
 </addon>
 <addon id="script.module.starfleetscrapers"
        name="Starfleet Scrapers"
-       version="1.3.195"
+       version="1.3.196"
        provider-name="HazMat">
   <requires>
     <import addon="xbmc.python" version="3.0.0"/>
@@ -560,7 +563,9 @@ v1.4.25 - New: when Use debrid is switched off in Starfleet, paired debrid accou
     <assets><icon>icon.png</icon></assets>
     <assets><fanart>fanart.jpg</fanart></assets>
     <license>GPL-3.0-or-later</license>
-    <news>v1.3.195 - Live channels: every player's address is looked at before it is handed to Kodi, so a channel that is off the air says so and one that is on plays from the first player that has it. TVA is always in All Channels.
+    <news>v1.3.196 - Channel lists are made ready in the background only while nobody is moving through the menus.
+
+v1.3.195 - Live channels: every player's address is looked at before it is handed to Kodi, so a channel that is off the air says so and one that is on plays from the first player that has it. TVA is always in All Channels.
 
 v1.3.194 - Adult &gt; Scenes: 42 more sites, each with its newest videos and most with search and categories. Pictures show on sites that load them late.
 
@@ -905,7 +910,7 @@ v1.3.102 - Fixed: Usenet (NZB) results now show for Premiumize and TorBox users 
         </assets>
     </extension>
 </addon>
-  <addon id="plugin.program.hazmatwizard" name="HazMat Wizard" version="2.1.9" provider-name="HazMat77">
+  <addon id="plugin.program.hazmatwizard" name="HazMat Wizard" version="2.2.0" provider-name="HazMat77">
     <requires>
         <import addon="xbmc.python" version="3.0.0"/>
     </requires>
@@ -918,7 +923,9 @@ v1.3.102 - Fixed: Usenet (NZB) results now show for Premiumize and TorBox users 
         <description lang="en_GB">HazMat Wizard installs complete builds for Kodi 21 and Kodi 22, HazMat skins and the Starfleet plugin. Its maintenance tools clean Kodi by themselves every time it starts, optimize the settings for your device, test the connection, check your sign-ins and share them with every app, update all add-ons at once, explain Kodi's log in plain words, show which add-on slows down the start, back up by themselves every week, and more.</description>
         <platform>all</platform>
         <license>CC-BY-SA-4.0</license>
-        <news>v2.1.9 - Kodi 21: the home menu is put together once per start there too, not every time the home screen opens.
+        <news>v2.2.0 - For the HazMat builds that are already installed, put in when Kodi starts: Gratis Red opens its TV shows and its movies instead of its list of trackers; a row can only be opened when it shows what belongs to the highlighted add-on; a page that is loading no longer shows the page of the add-on you were in before; and the rows of the home screen show much sooner.
+
+v2.1.9 - Kodi 21: the home menu is put together once per start there too, not every time the home screen opens.
 
 v2.1.8 - Fixed: the lighter helper of converted Kodi 22 builds could make an add-on fail to load once in a while.
 
@@ -944,7 +951,7 @@ v2.1.6 - The player of the HazMat Covert build has a stop button.
         </assets>
     </extension>
 </addon>
-  <addon id="script.skin.starfleetbuilder" name="Starfleet Build Maker" version="2.2.5" provider-name="HazMat">
+  <addon id="script.skin.starfleetbuilder" name="Starfleet Build Maker" version="2.2.6" provider-name="HazMat">
     <requires>
         <import addon="xbmc.python" version="3.0.0"/>
         <import addon="xbmc.addon" version="20.0.0"/>
@@ -972,7 +979,9 @@ The last step makes the build zip for Kodi 21, Kodi 22 or both, without sign-ins
             <icon>icon.png</icon>
             <fanart>fanart.jpg</fanart>
         </assets>
-        <news>v2.2.5 - When your sections are in the skin, the Build Maker asks if you want to save the build as a zip. Before, it closed and you had to find step 6 yourself. The folder for the zip is asked for every time, with the last one on top. In a release candidate of Kodi 22 it took that Kodi for Kodi 21 and made a wrong extra zip: that is repaired.
+        <news>v2.2.6 - Rows of your build show much sooner: they are handed over by a small add-on that stays loaded. Gratis Red opens its TV shows and its movies instead of its list of trackers.
+
+v2.2.5 - When your sections are in the skin, the Build Maker asks if you want to save the build as a zip. Before, it closed and you had to find step 6 yourself. The folder for the zip is asked for every time, with the last one on top. In a release candidate of Kodi 22 it took that Kodi for Kodi 21 and made a wrong extra zip: that is repaired.
 
 v2.2.4 - Make the build zip: choose the folder from a list, your desktop, downloads, a USB drive, or any other place, also a drive in your network. The box ids of The Loop, Mad Titan and Torque Lite are not in the zip, and they are deleted in your Kodi too. Checking the files on Windows takes seconds instead of minutes. One file that cannot be read no longer stops the zip, and when something is wrong it says what.
 
@@ -1695,7 +1704,7 @@ v1.0.0 - First version.</news>
     <disclaimer lang="zh_CN">不支持使用鼠标、游戏和触摸屏。安装此皮肤表示您同意，未经我事先同意，您不得以任何方式将其用于商业目的。我与任何可用的 Kodi 发行版都没有关联，我不会对列入黑名单、被禁止或非法的第三方插件提供任何支持。</disclaimer>
   </extension>
 </addon>
-<addon id="hazmat.pvr" name="HazMat PVR" version="1.0.3" provider-name="HazMat">
+<addon id="hazmat.pvr" name="HazMat PVR" version="1.0.4" provider-name="HazMat">
 	<requires>
 		<import addon="xbmc.python" version="3.0.1"/>
 	</requires>
@@ -1708,7 +1717,9 @@ v1.0.0 - First version.</news>
 		<description lang="en_GB">A TV guide for up to five providers: M3U, Xtream Codes, Stalker, or the live channels of the add-ons in this Kodi. A channel that several of them have is in the guide once, and you choose where it plays from. The picture stays in the corner while you look around.</description>
 		<platform>all</platform>
 		<license>GPL-2.0-or-later</license>
-		<news>v1.0.3 - The ready-made TV guide is loaded before the full ones: programmes show in seconds after the first start.
+		<news>v1.0.4 - The channels of Starfleet come in by themselves, and when Starfleet is not installed you are asked whether to install it. While channels load you see what is being read, how far it is and how many channels there are. Wizards and tools are no longer read as if they had live TV, and work nobody asked for waits until you are not using the remote.
+
+v1.0.3 - The ready-made TV guide is loaded before the full ones: programmes show in seconds after the first start.
 
 v1.0.2 - Back stops the channel. OK over the full picture opens buttons: Guide, Stop, Pause and Sources. To keep watching after closing the guide, hold OK and choose Close the guide, keep watching.
 
@@ -1862,5 +1873,24 @@ v1.0.1 - Reading the channels of your other add-ons no longer fills the screen w
     <license>GPL-2.0-or-later</license>
     <assets><icon>icon.png</icon><fanart>fanart.jpg</fanart></assets>
   </extension>
+</addon>
+<addon id="plugin.program.starfleetrows" name="Starfleet Rows" version="1.0.0" provider-name="HazMat">
+	<requires>
+		<import addon="xbmc.python" version="3.0.0"/>
+	</requires>
+	<extension point="xbmc.python.pluginsource" library="default.py">
+		<provides>executable</provides>
+	</extension>
+	<extension point="xbmc.addon.metadata">
+		<reuselanguageinvoker>true</reuselanguageinvoker>
+		<assets>
+			<icon>icon.png</icon>
+		</assets>
+		<summary lang="en_GB">Rows of a home screen, at once</summary>
+		<description lang="en_GB">Part of Starfleet: hands Kodi the lists that Starfleet keeps ready, for the rows of a home screen. It stays loaded between two rows, so a row does not have to wait for an add-on to start. There is nothing to set up or to open here.</description>
+		<platform>all</platform>
+		<license>GPL-2.0</license>
+		<news>v1.0.0 - First version.</news>
+	</extension>
 </addon>
 </addons>
