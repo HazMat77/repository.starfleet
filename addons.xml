@@ -28,7 +28,7 @@
   </addon>
   <addon id="plugin.video.starfleet"
        name="Starfleet"
-       version="2.3.775"
+       version="2.3.776"
        provider-name="HazMat">
 
   <requires>
@@ -63,7 +63,9 @@
     <forum/>
     <website/>
     <source/>
-    <news>v2.3.775 - New: My Channels, television channels made of films and shows, with a guide. Tuning in joins what is on at that minute and the next title follows by itself. Make one from a genre, a decade, a box set, a show or your favorites, in Live TV. They are in the guide of HazMat PVR as well.
+    <news>v2.3.776 - My Channels: a channel made while the schedules are being renewed keeps its own schedule.
+
+v2.3.775 - New: My Channels, television channels made of films and shows, with a guide. Tuning in joins what is on at that minute and the next title follows by itself. Make one from a genre, a decade, a box set, a show or your favorites, in Live TV. They are in the guide of HazMat PVR as well.
 
 v2.3.774 - The check for updates waits until nobody is using Kodi, and My List of the HazMat skins is made ready by the service instead of a script of its own.
 
@@ -553,7 +555,7 @@ v1.4.25 - New: when Use debrid is switched off in Starfleet, paired debrid accou
 </addon>
 <addon id="script.module.starfleetscrapers"
        name="Starfleet Scrapers"
-       version="1.3.196"
+       version="1.3.197"
        provider-name="HazMat">
   <requires>
     <import addon="xbmc.python" version="3.0.0"/>
@@ -573,7 +575,9 @@ v1.4.25 - New: when Use debrid is switched off in Starfleet, paired debrid accou
     <assets><icon>icon.png</icon></assets>
     <assets><fanart>fanart.jpg</fanart></assets>
     <license>GPL-3.0-or-later</license>
-    <news>v1.3.196 - Channel lists are made ready in the background only while nobody is moving through the menus.
+    <news>v1.3.197 - Supernatural no longer lists the 4K episodes of the nature series "Super/Natural". Its releases are also written with a hyphen, which the check let through.
+
+v1.3.196 - Channel lists are made ready in the background only while nobody is moving through the menus.
 
 v1.3.195 - Live channels: every player's address is looked at before it is handed to Kodi, so a channel that is off the air says so and one that is on plays from the first player that has it. TVA is always in All Channels.
 
