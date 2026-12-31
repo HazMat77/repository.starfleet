@@ -28,7 +28,7 @@
   </addon>
   <addon id="plugin.video.starfleet"
        name="Starfleet"
-       version="2.3.768"
+       version="2.3.769"
        provider-name="HazMat">
 
   <requires>
@@ -62,7 +62,9 @@
     <forum/>
     <website/>
     <source/>
-    <news>v2.3.768 - Much faster: menus, sports pages and channel lists open at once the second time and are kept fresh in the background, and the add-on itself starts about three times quicker. TVA from TVA+ is at the top of the channel list. In the HazMat skins the running service now looks after My List and Continue Watching, so opening the home screen no longer starts a script.
+    <news>v2.3.769 - Fixed: the quicker start of 2.3.768 could make a part of the add-on fail to load once in a while.
+
+v2.3.768 - Much faster: menus, sports pages and channel lists open at once the second time and are kept fresh in the background, and the add-on itself starts about three times quicker. TVA from TVA+ is at the top of the channel list. In the HazMat skins the running service now looks after My List and Continue Watching, so opening the home screen no longer starts a script.
 
 v2.3.767 - HazMat PVR gets the ready-made TV guide first, so the programmes are there in seconds; the full guides follow.
 
@@ -901,7 +903,7 @@ v1.3.102 - Fixed: Usenet (NZB) results now show for Premiumize and TorBox users 
         </assets>
     </extension>
 </addon>
-  <addon id="plugin.program.hazmatwizard" name="HazMat Wizard" version="2.1.7" provider-name="HazMat77">
+  <addon id="plugin.program.hazmatwizard" name="HazMat Wizard" version="2.1.8" provider-name="HazMat77">
     <requires>
         <import addon="xbmc.python" version="3.0.0"/>
     </requires>
@@ -914,7 +916,9 @@ v1.3.102 - Fixed: Usenet (NZB) results now show for Premiumize and TorBox users 
         <description lang="en_GB">HazMat Wizard installs complete builds for Kodi 21 and Kodi 22, HazMat skins and the Starfleet plugin. Its maintenance tools clean Kodi by themselves every time it starts, optimize the settings for your device, test the connection, check your sign-ins and share them with every app, update all add-ons at once, explain Kodi's log in plain words, show which add-on slows down the start, back up by themselves every week, and more.</description>
         <platform>all</platform>
         <license>CC-BY-SA-4.0</license>
-        <news>v2.1.7 - HazMat Covert and HazMat Zion answer at once: the wizard makes the skin quicker at the next start of Kodi, also in a build that is already installed. Text that scrolled by itself kept a TV box drawing the whole screen all the time, windows faded out before the next one opened, and the home screen started two scripts each time. Converted Kodi 22 builds: the helper of the older add-ons loads only what is needed, so every one of those add-ons opens sooner. POV gets its links from Starfleet Scrapers without waiting for the slowest sources. The automatic clean runs once a day, not at every start.
+        <news>v2.1.8 - Fixed: the lighter helper of converted Kodi 22 builds could make an add-on fail to load once in a while.
+
+v2.1.7 - HazMat Covert and HazMat Zion answer at once: the wizard makes the skin quicker at the next start of Kodi, also in a build that is already installed. Text that scrolled by itself kept a TV box drawing the whole screen all the time, windows faded out before the next one opened, and the home screen started two scripts each time. Converted Kodi 22 builds: the helper of the older add-ons loads only what is needed, so every one of those add-ons opens sooner. POV gets its links from Starfleet Scrapers without waiting for the slowest sources. The automatic clean runs once a day, not at every start.
 
 v2.1.6 - The player of the HazMat Covert build has a stop button.
 
