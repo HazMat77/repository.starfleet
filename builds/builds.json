@@ -4,7 +4,7 @@
   {
    "id": "hazmat-covert",
    "name": "HazMat Covert",
-   "version": "1.1.2",
+   "version": "1.1.3",
    "date": "December 2026",
    "about": "Movies, TV shows, sports, anime, kids, radio, a TV guide and 24/7 channels, each with its own page of apps, rows and trailers.",
    "text": "Every section has its own page: the apps that have it, and rows from the app you highlight. Trailers play by themselves in the corner. Favorites saved in any app come together in My List.[CR][CR]Inside: Starfleet, Gratis Red, Gears, The Crew, POV, Umbrella, Red Light, The Loop, Mad Titan, SportHD, LoopTV and Dailymotion.",
@@ -34,21 +34,21 @@
    ],
    "versions": {
     "21": {
-     "version": "1.1.2",
-     "url": "https://github.com/HazMat77/repository.starfleet/releases/download/builds-covert-1.1.2/hazmat-covert-1.1.2-kodi21.zip",
-     "size": 144829669,
-     "unpacked": 233002953,
-     "sha256": "edce87cdde659090164323f244a2f7392b5fb42d2b00826b32530e99bef686d6"
+     "version": "1.1.3",
+     "url": "https://github.com/HazMat77/repository.starfleet/releases/download/builds-covert-1.1.3/hazmat-covert-1.1.3-kodi21.zip",
+     "size": 145179408,
+     "unpacked": 233143908,
+     "sha256": "be877739d3ce5e8bca1c41d495f05f5f65df8896d8d8e8244b9318b6e3ab4449"
     },
     "22": {
-     "version": "1.1.2",
-     "url": "https://github.com/HazMat77/repository.starfleet/releases/download/builds-covert-1.1.2/hazmat-covert-1.1.2-kodi22.zip",
-     "size": 145128153,
-     "unpacked": 233722961,
-     "sha256": "5affbfe637eb367d14b8c5e7cb7f44a7dd524b1560aab8cea440780200ecb14c"
+     "version": "1.1.3",
+     "url": "https://github.com/HazMat77/repository.starfleet/releases/download/builds-covert-1.1.3/hazmat-covert-1.1.3-kodi22.zip",
+     "size": 145478107,
+     "unpacked": 233861494,
+     "sha256": "200d3d39da712a35159268cd5eaafd2bb57a3c855e47daaf3f546bfaef3b62c6"
     }
    },
-   "news": "Gratis Red opens its own TV shows and movies. A row can only be opened when it shows what belongs to the highlighted section or add-on, and a loading page no longer shows the page before it. Rows show sooner, and Starfleet no longer opens by itself.",
+   "news": "Fixed: Starfleet, HazMat PVR and other add-ons of the build no longer updated by themselves. Gratis Red and Red Light have their repository back. Everything inside is up to date, with My Channels and Games in Starfleet.",
    "retired": {
     "addons": [
      "repository.gearheads2"
