@@ -28,7 +28,7 @@
   </addon>
   <addon id="plugin.video.starfleet"
        name="Starfleet"
-       version="2.3.772"
+       version="2.3.773"
        provider-name="HazMat">
 
   <requires>
@@ -63,7 +63,9 @@
     <forum/>
     <website/>
     <source/>
-    <news>v2.3.772 - The loading window no longer comes up over the TV guide or another screen while rows are filled in the background. It only shows where you open a list.
+    <news>v2.3.773 - Background work waits while a page is loading in any add-on, and begins later after Kodi starts.
+
+v2.3.772 - The loading window no longer comes up over the TV guide or another screen while rows are filled in the background. It only shows where you open a list.
 
 v2.3.771 - Fixed: Starfleet could open by itself about half a minute after Kodi started, and going back from one of its sections could close Kodi. Rows of the home screen show much sooner: they are handed over by a small add-on that stays loaded (it comes in by itself), their hold-OK menus are no longer read each time, and their pictures are loaded in the size they are shown in. Everything Starfleet does in the background now waits until nobody has touched the remote for a while, so other add-ons open their pages at full speed.
 
@@ -912,7 +914,7 @@ v1.3.102 - Fixed: Usenet (NZB) results now show for Premiumize and TorBox users 
         </assets>
     </extension>
 </addon>
-  <addon id="plugin.program.hazmatwizard" name="HazMat Wizard" version="2.2.3" provider-name="HazMat77">
+  <addon id="plugin.program.hazmatwizard" name="HazMat Wizard" version="2.2.4" provider-name="HazMat77">
     <requires>
         <import addon="xbmc.python" version="3.0.0"/>
     </requires>
@@ -925,7 +927,9 @@ v1.3.102 - Fixed: Usenet (NZB) results now show for Premiumize and TorBox users 
         <description lang="en_GB">HazMat Wizard installs complete builds for Kodi 21 and Kodi 22, HazMat skins and the Starfleet plugin. Its maintenance tools clean Kodi by themselves every time it starts, optimize the settings for your device, test the connection, check your sign-ins and share them with every app, update all add-ons at once, explain Kodi's log in plain words, show which add-on slows down the start, back up by themselves every week, and more.</description>
         <platform>all</platform>
         <license>CC-BY-SA-4.0</license>
-        <news>v2.2.3 - After a build went in, POV and Red Light could be left without your debrid sign-in, and then they switch their scrapers off. The wizard gives it back by itself at the next start, and never takes an emptied app for signed out again.
+        <news>v2.2.4 - A fresh install that keeps your sign-ins now keeps all of them: TMDB, custom Trakt, Scrob and Floppy as well, which tracker each app uses, and the lists that came from your trackers. It also keeps the film details the apps had already looked up. Without those every section was slow again after a fresh install.
+
+v2.2.3 - After a build went in, POV and Red Light could be left without your debrid sign-in, and then they switch their scrapers off. The wizard gives it back by itself at the next start, and never takes an emptied app for signed out again.
 
 v2.2.2 - Putting a build in or updating it finishes also when an add-on is using its settings at that moment: before, that could break the settings of Red Light and stop the wizard before its last steps. Your favorites and watched lists are saved with the newest changes. Only one build can be put in at a time.
 
