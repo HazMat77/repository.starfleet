@@ -492,7 +492,7 @@ v2.3.215 - Fixed three real skin-navigation bugs found by live-testing on the Fi
 </addon>
   <addon id="script.module.starfleetresolve"
        name="Starfleet Resolver"
-       version="1.4.63"
+       version="1.4.64"
        provider-name="HazMat">
   <requires>
     <import addon="xbmc.python" version="3.0.0"/>
@@ -511,7 +511,9 @@ v2.3.215 - Fixed three real skin-navigation bugs found by live-testing on the Fi
     <description lang="en">Resolves video player and host addresses to playable streams. Covers sports, live and adult hosts that other resolvers do not, and falls back to ResolveURL for every host it knows.</description>
     <platform>all</platform>
     <license>GPL-3.0-or-later</license>
-    <news>v1.4.63 - Voe gets a second, longer try when its server answers late, and one slow moment no longer closes it for five minutes. VixSrc playlists play at once. StreamWish opens faster.
+    <news>v1.4.64 - TokyoMotion and SexTVx videos play. StreamTape is read the way its own player does it, with its newer addresses, and a video it says was deleted is skipped at once.
+
+v1.4.63 - Voe gets a second, longer try when its server answers late, and one slow moment no longer closes it for five minutes. VixSrc playlists play at once. StreamWish opens faster.
 
 v1.4.62 - The check of the debrid accounts after Kodi starts waits until nobody is using Kodi.
 
